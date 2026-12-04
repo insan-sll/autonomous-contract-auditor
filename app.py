@@ -27,11 +27,114 @@ from contract_auditor.extraction import (  # noqa: E402
     GeminiContractExtractor,
     read_pdf_text,
 )
-from contract_auditor.policy import CompliancePolicy, audit  # noqa: E402
+from contract_auditor.policy import ClausePolicy, CompliancePolicy, audit, check_clauses  # noqa: E402
+from contract_auditor.presets import DISCLAIMER, PresetError, load_manifest, load_preset  # noqa: E402
+from contract_auditor.scanner import scan_pdf  # noqa: E402
 from contract_auditor.schemas import ContractExtraction  # noqa: E402
 
 st.set_page_config(page_title="Contract Compliance Auditor", layout="wide")
 st.title("Contract Compliance Auditor")
+st.write(
+    "Two ways to audit purchasing terms. **1:** fixed rules scan real, publicly published OEM "
+    "terms in one click, with page and section citations and no API key. **2:** a language "
+    "model extracts a vendor contract's terms, then plain Python rules decide pass or fail."
+)
+
+# ---- 1. Rule-based clause scan: no model, no API key ------------------------------------
+
+st.header("1. Scan real public OEM purchasing terms")
+st.caption(DISCLAIMER)
+
+presets = load_manifest()
+pick_col, upload_col = st.columns([3, 2])
+preset = pick_col.selectbox(
+    "Load Real Public OEM Contract",
+    presets,
+    format_func=lambda p: f"{p.title} · {p.jurisdiction}",
+    key="preset",
+)
+own_pdf = upload_col.file_uploader("…or scan your own PDF", type=["pdf"], key="scan_upload")
+
+with st.expander("Example policy for the scan"):
+    p1, p2, p3 = st.columns(3)
+    max_pay = p1.slider("Maximum payment days", 0, 120, 30, 5, key="scan_pay")
+    max_war = p2.slider("Maximum warranty (months)", 0, 72, 24, 6, key="scan_war")
+    incoterms = p3.multiselect(
+        "Accepted default Incoterms",
+        ["EXW", "FCA", "FAS", "FOB", "CPT", "CIP", "DAP", "DPU", "DDP"],
+        default=["EXW", "FCA"],
+        key="scan_inco",
+    )
+clause_policy = ClausePolicy(int(max_pay), int(max_war), tuple(incoterms))
+
+if st.button("Scan clauses", type="primary", key="scan_clauses"):
+    st.session_state.pop("clause_scan", None)
+    try:
+        if own_pdf is not None:
+            source, scan_bytes, note = own_pdf.name, own_pdf.getvalue(), ""
+        else:
+            with st.spinner(f"Loading {preset.title} from the publisher..."):
+                doc = load_preset(preset)
+            source, scan_bytes = preset.title, doc.pdf_bytes
+            note = (
+                f"Loaded from the {doc.origin}; SHA-256 matches the manifest."
+                if doc.matches_manifest
+                else f"Loaded from the {doc.origin}. The publisher has changed this PDF since the "
+                "manifest was recorded, so the figures may differ from the README."
+            )
+        report = scan_pdf(scan_bytes, source, clause_policy)
+        st.session_state["clause_scan"] = (report.scan, source, note)
+    except (PresetError, DocumentError) as exc:
+        st.warning(str(exc))
+
+clause_scan = st.session_state.get("clause_scan")
+if clause_scan is not None:
+    scan, source, note = clause_scan
+    checks = {c.field: c for c in check_clauses(scan, clause_policy)}
+    deviations = [c for c in checks.values() if c.status == "deviation"]
+    st.markdown(f"**{source}** · {scan.pages} pages · {len(deviations)} deviation(s)")
+    if note:
+        st.caption(note)
+    labels = {
+        "payment_days": "Payment",
+        "early_payment_discount": "Early-payment discount",
+        "warranty": "Warranty",
+        "incoterm_default": "Default Incoterm",
+        "spare_parts_years": "Spare parts",
+    }
+    rows = []
+    for key, label in labels.items():
+        f = getattr(scan, key)
+        if f is None:
+            found, cite = "not stated", ""
+        else:
+            found = f.code or (
+                f"{f.value} {f.unit}" + (f", {f.percent:g}%" if f.percent else "")
+                if f.value is not None
+                else f.basis
+            )
+            cite = f"p.{f.citation.page} · {f.citation.section}"
+        check = checks.get(key)
+        rows.append(
+            {
+                "Clause": label,
+                "Found": found,
+                "Check": f"{check.status}: {check.detail}" if check else "",
+                "Citation": cite,
+            }
+        )
+    st.dataframe(rows, hide_index=True)
+    with st.expander("Quoted text"):
+        for key, label in labels.items():
+            f = getattr(scan, key)
+            if f is not None:
+                st.markdown(f"**{label}** (p.{f.citation.page}): {f.citation.quote}")
+
+st.divider()
+
+# ---- 2. LLM extraction + policy rules: needs a Gemini API key ----------------------------
+
+st.header("2. Audit a vendor contract with the language model")
 st.write(
     "Upload a vendor contract as a text-based PDF. A language model extracts the commercial "
     "terms, then plain Python rules decide whether the contract meets your procurement policy."

@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import logging
 import tempfile
 import urllib.request
 from dataclasses import dataclass
@@ -29,6 +30,9 @@ DISCLAIMER = (
     "Publicly published OEM purchasing terms for technical demonstration only — "
     "zero proprietary data."
 )
+
+
+log = logging.getLogger(__name__)
 
 
 class PresetError(RuntimeError):
@@ -84,9 +88,18 @@ def download(url: str, timeout: float = 30.0) -> bytes:
     return body
 
 
+def is_available(
+    preset: Preset, preset_dir: Path | None = None, cache_dir: Path | None = None
+) -> bool:
+    """True when a local copy or a cached download exists, so no download is needed."""
+    preset_dir, cache_dir = preset_dir or PRESET_DIR, cache_dir or CACHE_DIR
+    return (preset_dir / preset.filename).is_file() or (cache_dir / preset.filename).is_file()
+
+
 def load_preset(
-    preset: Preset, preset_dir: Path = PRESET_DIR, cache_dir: Path = CACHE_DIR
+    preset: Preset, preset_dir: Path | None = None, cache_dir: Path | None = None
 ) -> PresetDocument:
+    preset_dir, cache_dir = preset_dir or PRESET_DIR, cache_dir or CACHE_DIR
     local = preset_dir / preset.filename
     if local.is_file():
         return PresetDocument(preset, local.read_bytes(), "local copy")
@@ -96,8 +109,12 @@ def load_preset(
     try:
         body = download(preset.url)
     except Exception as exc:
+        # The server path goes to the log only; messages may reach a browser.
+        log.warning(
+            "Download of %s failed (%s); a local copy would go to %s", preset.id, exc, local
+        )
         hint = (
-            f" Save the PDF from {preset.url} as {local} and run again."
+            f" Save the PDF from {preset.url} as data/public_oem_presets/{preset.filename}."
             if preset.fetch == "local"
             else ""
         )

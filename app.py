@@ -11,6 +11,7 @@ import hashlib
 import os
 import sys
 from pathlib import Path
+from urllib.parse import urlparse
 
 import streamlit as st
 
@@ -28,7 +29,14 @@ from contract_auditor.extraction import (  # noqa: E402
     read_pdf_text,
 )
 from contract_auditor.policy import ClausePolicy, CompliancePolicy, audit, check_clauses  # noqa: E402
-from contract_auditor.presets import DISCLAIMER, PresetError, load_manifest, load_preset  # noqa: E402
+from contract_auditor.presets import (  # noqa: E402
+    DISCLAIMER,
+    Preset,
+    PresetError,
+    is_available,
+    load_manifest,
+    load_preset,
+)
 from contract_auditor.scanner import scan_pdf  # noqa: E402
 from contract_auditor.schemas import ContractExtraction  # noqa: E402
 
@@ -45,15 +53,28 @@ st.write(
 st.header("1. Scan real public OEM purchasing terms")
 st.caption(DISCLAIMER)
 
+
+def preset_label(p: Preset) -> str:
+    if p.fetch == "local":  # the publisher blocks automated downloads
+        name = p.id.replace("-", " ").upper()
+        return f"{name} (Manual upload — publisher blocks automated downloads)"
+    return f"{p.title} · {p.jurisdiction}"
+
+
 presets = load_manifest()
 pick_col, upload_col = st.columns([3, 2])
 preset = pick_col.selectbox(
-    "Load Real Public OEM Contract",
-    presets,
-    format_func=lambda p: f"{p.title} · {p.jurisdiction}",
-    key="preset",
+    "Load Real Public OEM Contract", presets, format_func=preset_label, key="preset"
 )
 own_pdf = upload_col.file_uploader("…or scan your own PDF", type=["pdf"], key="scan_upload")
+manual_only = own_pdf is None and preset.fetch == "local" and not is_available(preset)
+if manual_only:
+    st.info(
+        f"{urlparse(preset.url).netloc.removeprefix('www.')} blocks automated server downloads. "
+        "Open the "
+        f"[official PDF]({preset.url}) in your browser, save it, and drop it into the PDF "
+        "uploader beside this panel to run the same deterministic clause scan."
+    )
 
 with st.expander("Example policy for the scan"):
     p1, p2, p3 = st.columns(3)
@@ -67,7 +88,7 @@ with st.expander("Example policy for the scan"):
     )
 clause_policy = ClausePolicy(int(max_pay), int(max_war), tuple(incoterms))
 
-if st.button("Scan clauses", type="primary", key="scan_clauses"):
+if st.button("Scan clauses", type="primary", key="scan_clauses", disabled=manual_only):
     st.session_state.pop("clause_scan", None)
     try:
         if own_pdf is not None:
@@ -84,7 +105,13 @@ if st.button("Scan clauses", type="primary", key="scan_clauses"):
             )
         report = scan_pdf(scan_bytes, source, clause_policy)
         st.session_state["clause_scan"] = (report.scan, source, note)
-    except (PresetError, DocumentError) as exc:
+    except PresetError:
+        # The detailed reason is logged on the server; the page never shows server paths.
+        st.warning(
+            f"Could not download {preset.title} from the publisher right now. Try again later, "
+            "or upload the PDF beside this panel."
+        )
+    except DocumentError as exc:
         st.warning(str(exc))
 
 clause_scan = st.session_state.get("clause_scan")

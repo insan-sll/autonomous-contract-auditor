@@ -16,3 +16,6 @@ build/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Public OEM preset PDFs: downloaded on demand, not redistributed in this repo
+data/public_oem_presets/*.pdf

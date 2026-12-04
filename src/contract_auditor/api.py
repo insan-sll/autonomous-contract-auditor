@@ -6,7 +6,7 @@ import logging
 from functools import lru_cache
 from typing import Annotated
 
-from fastapi import Depends, FastAPI, File, HTTPException, UploadFile, status
+from fastapi import Depends, FastAPI, File, HTTPException, Query, UploadFile, status
 
 from contract_auditor import __version__
 from contract_auditor.config import Settings
@@ -17,8 +17,10 @@ from contract_auditor.extraction import (
     GeminiContractExtractor,
     read_pdf_text,
 )
-from contract_auditor.policy import audit
-from contract_auditor.schemas import ComplianceReport
+from contract_auditor.policy import ClausePolicy, audit
+from contract_auditor.presets import Preset, PresetError, get_preset, load_manifest, load_preset
+from contract_auditor.scanner import scan_pdf
+from contract_auditor.schemas import ClauseScanReport, ComplianceReport
 
 logger = logging.getLogger(__name__)
 
@@ -80,3 +82,60 @@ def audit_contract(
         ) from exc
 
     return audit(extraction, settings.policy)
+
+
+# ---- Rule-based clause scan: no API key needed -------------------------------------------
+
+
+def clause_policy(
+    max_payment_days: Annotated[int, Query(ge=0)] = 30,
+    max_warranty_months: Annotated[int, Query(ge=0)] = 24,
+    accepted_incoterms: Annotated[str, Query(description="Comma-separated codes")] = "EXW,FCA",
+) -> ClausePolicy:
+    codes = tuple(c.strip().upper() for c in accepted_incoterms.split(",") if c.strip())
+    return ClausePolicy(max_payment_days, max_warranty_months, codes)
+
+
+@app.get("/presets", response_model=list[Preset])
+def list_presets() -> list[Preset]:
+    """Publicly published OEM purchasing terms that /presets/{id}/scan can audit."""
+    return load_manifest()
+
+
+@app.get("/presets/{preset_id}/scan", response_model=ClauseScanReport)
+def scan_preset(
+    preset_id: str, policy: Annotated[ClausePolicy, Depends(clause_policy)]
+) -> ClauseScanReport:
+    try:
+        doc = load_preset(get_preset(preset_id))
+    except KeyError as exc:
+        raise HTTPException(status_code=404, detail=f"Unknown preset {preset_id!r}.") from exc
+    except PresetError as exc:
+        raise HTTPException(status.HTTP_502_BAD_GATEWAY, detail=str(exc)) from exc
+    try:
+        return scan_pdf(doc.pdf_bytes, doc.preset.title, policy)
+    except DocumentError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+
+
+@app.post("/scan-clauses", response_model=ClauseScanReport)
+def scan_clauses_upload(
+    file: Annotated[UploadFile, File(description="Purchasing terms as a text-based PDF")],
+    settings: Annotated[Settings, Depends(get_settings)],
+    policy: Annotated[ClausePolicy, Depends(clause_policy)],
+) -> ClauseScanReport:
+    pdf_bytes = file.file.read(settings.max_upload_bytes + 1)
+    if len(pdf_bytes) > settings.max_upload_bytes:
+        raise HTTPException(
+            status_code=413,
+            detail=f"File exceeds the {settings.max_upload_bytes // (1024 * 1024)} MB limit.",
+        )
+    if not pdf_bytes.startswith(PDF_MAGIC):
+        raise HTTPException(
+            status_code=status.HTTP_415_UNSUPPORTED_MEDIA_TYPE,
+            detail="Only PDF files are supported.",
+        )
+    try:
+        return scan_pdf(pdf_bytes, file.filename or "upload.pdf", policy)
+    except DocumentError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc

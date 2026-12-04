@@ -52,6 +52,73 @@ def read_pdf_text(pdf_bytes: bytes) -> str:
     return text
 
 
+# Two-column detection: a vertical band at least this wide (PDF points) in the middle third of
+# the page that almost no text row touches is read as a gutter between columns.
+_GUTTER_PT = 6
+
+
+def _gutter_x(page: pymupdf.Page) -> float | None:
+    words = [w for w in page.get_text("words") if str(w[4]).strip()]  # type: ignore[no-untyped-call]
+    if len(words) < 40:
+        return None
+    width = float(page.rect.width)
+    lo, hi = int(width * 0.35), int(width * 0.65)
+    rows: dict[int, list[tuple[float, float]]] = {}
+    for w in words:
+        rows.setdefault(round(float(w[1]) / 3), []).append((float(w[0]), float(w[2])))
+    busy = [0] * (hi - lo)
+    for spans in rows.values():
+        hit: set[int] = set()
+        for a, b in spans:
+            hit.update(range(max(lo, int(a - 1)), min(hi, int(b + 2))))
+        for x in hit:
+            busy[x - lo] += 1
+    limit = max(1.0, len(rows) * 0.03)
+    best: tuple[int, int] | None = None
+    run = start = 0
+    for i, v in enumerate(busy):
+        if v <= limit:
+            if run == 0:
+                start = i
+            run += 1
+            if run >= _GUTTER_PT and (best is None or run > best[1]):
+                best = (start, run)
+        else:
+            run = 0
+    return lo + best[0] + best[1] / 2 if best else None
+
+
+def read_pdf_pages(pdf_bytes: bytes) -> list[str]:
+    """Return the text of each page in reading order, reading two-column pages column by column.
+
+    Used by the rule-based clause scanner, which cites page numbers, so pages stay separate.
+    """
+    pages: list[str] = []
+    try:
+        with pymupdf.open(stream=pdf_bytes, filetype="pdf") as doc:  # type: ignore[no-untyped-call]
+            if doc.needs_pass:
+                raise DocumentError("The PDF is password-protected.")
+            for page in doc:
+                x = _gutter_x(page)
+                if x is None:
+                    pages.append(page.get_text(sort=True))
+                    continue
+                r = page.rect
+                left = page.get_text(clip=pymupdf.Rect(r.x0, r.y0, x, r.y1), sort=True)  # type: ignore[no-untyped-call]
+                right = page.get_text(clip=pymupdf.Rect(x, r.y0, r.x1, r.y1), sort=True)  # type: ignore[no-untyped-call]
+                pages.append(f"{left}\n{right}")
+    except DocumentError:
+        raise
+    except Exception as exc:  # PyMuPDF raises several unrelated types for bad input
+        raise DocumentError("The file is not a readable PDF.") from exc
+
+    if not any(p.strip() for p in pages):
+        raise DocumentError(
+            "The PDF has no text layer. Scanned contracts need OCR before they can be audited."
+        )
+    return pages
+
+
 class GeminiContractExtractor:
     """Calls Gemini with the Pydantic schema as a strict response schema."""
 

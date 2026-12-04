@@ -1,0 +1,1980 @@
+{
+  "source": "https://api.ted.europa.eu/v3/notices/search",
+  "query": "buyer-country=DEU AND notice-type=can-standard AND classification-cpv IN (31000000 34000000 42000000) SORT BY publication-date DESC",
+  "retrieved_at": "2026-12-04T09:56:02+00:00",
+  "total_matching": 47424,
+  "notices": [
+    {
+      "notice_number": "845499-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "Landkreis Eichsfeld - Zentrale Vergabestelle",
+      "title": "Germany – Motor vehicles – Kraftfahrzeuge (Kastenwagen)",
+      "cpv": "34100000",
+      "cpv_all": [
+        "34100000",
+        "34110000"
+      ],
+      "cpv_division": "34",
+      "winners": [],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/845499-2026"
+    },
+    {
+      "notice_number": "845681-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "Deutsches Elektronen-Synchrotron DESY",
+      "title": "Germany – Populated printed circuit boards – Manufacture and delivery of Substrates.",
+      "cpv": "31712310",
+      "cpv_all": [
+        "31712310"
+      ],
+      "cpv_division": "31",
+      "winners": [
+        "KOA Europe GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/845681-2026"
+    },
+    {
+      "notice_number": "844062-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "Die Autobahn GmbH des Bundes - NL Südbayern",
+      "title": "Germany – Installation of traffic guidance equipment – SBA A93 Süd-A8 Ost Bau VBA",
+      "cpv": "45316213",
+      "cpv_all": [
+        "45316213",
+        "45200000",
+        "45310000",
+        "34924000",
+        "34928472",
+        "34928320"
+      ],
+      "cpv_division": "34",
+      "winners": [],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/844062-2026"
+    },
+    {
+      "notice_number": "843382-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "Landkreis Goslar",
+      "title": "Germany – Chassis bodies – 2 Notfallkrankenwagen",
+      "cpv": "34139200",
+      "cpv_all": [
+        "34139200"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Mercedes-Benz AG",
+        "Ambulanz Mobile GmbH & Co. KG"
+      ],
+      "awarded_value": 417243.68,
+      "value_basis": "tender-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/843382-2026"
+    },
+    {
+      "notice_number": "843024-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "Bezirksamt Marzahn-Hellersdorf von Berlin",
+      "title": "Germany – Electric vehicles – Kauf von zwei E-LKW und sechs E-Transporter-Pritschenwagen für das Grünflächenamt",
+      "cpv": "34144900",
+      "cpv_all": [
+        "34144900",
+        "34144700",
+        "34134200",
+        "34134000",
+        "34142000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Iveco Nord Ost Nutzfahrzeuge GmbH",
+        "MAN Truck & Bus Deutschland GmbH",
+        "Volkswagen Automobile Berlin GmbH"
+      ],
+      "awarded_value": 665083.08,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/843024-2026"
+    },
+    {
+      "notice_number": "844139-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "Berliner Verkehrsbetriebe, Bereich Einkauf/ Materialwirtschaft",
+      "title": "Germany – Railway and tramway locomotives and rolling stock and associated parts – Achs und Wiegefedern ( H/HK)",
+      "cpv": "34600000",
+      "cpv_all": [
+        "34600000"
+      ],
+      "cpv_division": "34",
+      "winners": [],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/844139-2026"
+    },
+    {
+      "notice_number": "846532-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "Fraport AG",
+      "title": "Germany – Winter-maintenance vehicles – Lieferung von Vorfeldsprühern (KLK-KWS)",
+      "cpv": "34143000",
+      "cpv_all": [
+        "34143000"
+      ],
+      "cpv_division": "34",
+      "winners": [],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/846532-2026"
+    },
+    {
+      "notice_number": "845124-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "Bezirksklinikum Mittelfranken",
+      "title": "Germany – Electrical installation work – Gebäudeautomation",
+      "cpv": "45310000",
+      "cpv_all": [
+        "45310000",
+        "45317000",
+        "42961000",
+        "48921000",
+        "50710000"
+      ],
+      "cpv_division": "42",
+      "winners": [
+        "Siemens AG - Smart Infrastructure"
+      ],
+      "awarded_value": 100000.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/845124-2026"
+    },
+    {
+      "notice_number": "844271-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "Gemeinde Rövershagen über Amt Rostocker Heide",
+      "title": "Germany – Firefighting vehicles – Hilfeleistungs-Löschgruppenfahrzeuges HLF 20 für die Freiwillige Feuerwehr der Gemeinde Rövershagen",
+      "cpv": "34144210",
+      "cpv_all": [
+        "34144210",
+        "34144213",
+        "35111000",
+        "35112000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Schlingmann GmH & Co. KG",
+        "Brandschutztechnik NORD",
+        "Heavy Rescue Germany"
+      ],
+      "awarded_value": 707564.6,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/844271-2026"
+    },
+    {
+      "notice_number": "845246-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "Fraport AG",
+      "title": "Germany – Winter-maintenance vehicles – Lieferung von Kompaktkehrblasgeräten (KLK-KKM)",
+      "cpv": "34143000",
+      "cpv_all": [
+        "34143000",
+        "90610000"
+      ],
+      "cpv_division": "34",
+      "winners": [],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/845246-2026"
+    },
+    {
+      "notice_number": "846537-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "Landeshauptstadt Kiel - Der Oberbürgermeister",
+      "title": "Germany – Refuse-collection vehicles – Lieferung von 8 Abfallsammelfahrzeugen bestehend aus Niederflur-Fahrgestell, Pressplatten, Sammelaufbauten nebst Liftersystemen",
+      "cpv": "34144511",
+      "cpv_all": [
+        "34144511"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Daimler Truck AG Mercedes Benz",
+        "ZÖLLER-KIPPER GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/846537-2026"
+    },
+    {
+      "notice_number": "846556-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "Landesmesse Stuttgart GmbH & Co KG",
+      "title": "Germany – Air filters – Lieferung von Luftfiltern",
+      "cpv": "42514310",
+      "cpv_all": [
+        "42514310"
+      ],
+      "cpv_division": "42",
+      "winners": [
+        "FTB – Filtertechnik Brockmann GmbH & Co. KG"
+      ],
+      "awarded_value": 353000.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/846556-2026"
+    },
+    {
+      "notice_number": "845059-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "Stadt Emden",
+      "title": "Germany – Special-purpose mobile containers – Feuerwehr Emden / Abrollbehälter (AB Schiff und AB Technik)",
+      "cpv": "34221000",
+      "cpv_all": [
+        "34221000",
+        "34144210"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "GSF Sonderfahrzeugbau GmbH"
+      ],
+      "awarded_value": 383957.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/845059-2026"
+    },
+    {
+      "notice_number": "845335-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "AKK Altonaer Kinderkrankenhaus gGmbH",
+      "title": "Germany – Construction work – Ausschreibung von Starkstrom, Fernmelde- und Informationstechnik (Gewerk 440/450) für den Neubau des AKK",
+      "cpv": "45000000",
+      "cpv_all": [
+        "45000000",
+        "45232332",
+        "32500000",
+        "32520000",
+        "32522000",
+        "32412110",
+        "32524000",
+        "45231400",
+        "45232200",
+        "45232210",
+        "31321000"
+      ],
+      "cpv_division": "31",
+      "winners": [
+        "Elmü GmbH"
+      ],
+      "awarded_value": 1574673.04,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/845335-2026"
+    },
+    {
+      "notice_number": "845543-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "title": "Germany – Electrical signalling equipment for railways – Umbau_(19) L90 A Friedberg, Blockanp. ZSB Reichelsheim, (267) L90 A Nidda, Blockanp. ZSB Echzell",
+      "cpv": "34632200",
+      "cpv_all": [
+        "34632200"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Hitachi Rail GTS Deutschland GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/845543-2026"
+    },
+    {
+      "notice_number": "844640-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "Fraport AG",
+      "title": "Germany – Winter-maintenance vehicles – Lieferung von Feststoffstreuern (KLK-KWS)",
+      "cpv": "34143000",
+      "cpv_all": [
+        "34143000",
+        "90630000"
+      ],
+      "cpv_division": "34",
+      "winners": [],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/844640-2026"
+    },
+    {
+      "notice_number": "845052-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "DB RegioNetz Infrastruktur GmbH Südostbayernbahn (Bukr 16)",
+      "title": "Germany – Electrical signalling equipment for railways – Umbau ESTW-A L90 Laufenburg Bph2.3",
+      "cpv": "34632200",
+      "cpv_all": [
+        "34632200"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Hitachi Rail GTS Deutschland GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/845052-2026"
+    },
+    {
+      "notice_number": "845738-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "Wasserstraßen-Neubauamt Nord-Ostsee-Kanal",
+      "title": "Germany – Agricultural, farming, fishing, forestry and related products – Beschaffung Ökopunkte Sumpfwald",
+      "cpv": "03000000",
+      "cpv_all": [
+        "03000000",
+        "42900000"
+      ],
+      "cpv_division": "42",
+      "winners": [
+        "Schleswig-Holsteinische Landesforsten"
+      ],
+      "awarded_value": 215130.4,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/845738-2026"
+    },
+    {
+      "notice_number": "846062-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "title": "Germany – Electrical installations for railways – Pilotierung SOC-Anbindung ETCS-Z Hitachi am Standort ESTW-UZ Freiburg",
+      "cpv": "34632300",
+      "cpv_all": [
+        "34632300",
+        "34632100",
+        "34632200"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Hitachi Rail GTS Deutschland GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/846062-2026"
+    },
+    {
+      "notice_number": "843527-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "StädteRegion Aachen",
+      "title": "Germany – Firefighting vehicles – Beschaffung eines Abrollbehälter Einsatzstellenhygiene nach DIN 14505 - AB - 6900 - 1570 (AB-Hygiene) inkl. Beladung für den Brandschutz der StädteRegion Aachen",
+      "cpv": "34144210",
+      "cpv_all": [
+        "34144210",
+        "44613000"
+      ],
+      "cpv_division": "34",
+      "winners": [],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/843527-2026"
+    },
+    {
+      "notice_number": "846373-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "Stadt Schriesheim",
+      "title": "Germany – Turntable-ladder trucks – Lieferung einer Drehleiter DLA(K) 23/12 nach DIN EN 14043",
+      "cpv": "34144211",
+      "cpv_all": [
+        "34144211",
+        "35111000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Rosenbauer Deutschland GmbH",
+        "BTL Feuerwehrtechnik GmbH & Co. KG"
+      ],
+      "awarded_value": 922623.0,
+      "value_basis": "tender-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/846373-2026"
+    },
+    {
+      "notice_number": "844829-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "Hamburger Energienetze GmbH",
+      "title": "Germany – Electric vehicles – Rahmenbestellung - Ladeinfrastruktur",
+      "cpv": "34144900",
+      "cpv_all": [
+        "34144900"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "GP JOULE Connect GmbH",
+        "Cubos Service GmbH",
+        "VESTEL Holland B.V. Germany Branch Office",
+        "Temes Engineering GmbH",
+        "Siemens AG",
+        "Tritium NexGen Solutions B.V.",
+        "Entratek GmbH",
+        "Energielösung GmbH",
+        "Elektro Scholz",
+        "TankE GmbH",
+        "Moon Power Deutschland",
+        "ABL GmbH",
+        "Technagon GmbH",
+        "Alfen ICU B.V.",
+        "KEBA Energy Automation GmbH",
+        "Zaptec Deutschland GmbH",
+        "MENNEKES Elektrotechnik"
+      ],
+      "awarded_value": 20000000.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/844829-2026"
+    },
+    {
+      "notice_number": "845398-2026",
+      "publication_date": "2026-12-04",
+      "buyer": "Stadtverwaltung Mainz, Abt. Vergabe und Einkauf",
+      "title": "Germany – Firefighting vehicles – Lieferung von 4 MZF GW-San für die Feuerwehr Mainz und die Feuerwehr des Landkreises Mainz-Bingen",
+      "cpv": "34144210",
+      "cpv_all": [
+        "34144210"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Ewers Karosserie- und Fahrzeugbau GmbH & Co. KG"
+      ],
+      "awarded_value": 839922.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/845398-2026"
+    },
+    {
+      "notice_number": "839340-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Magistrat der Universitätsstadt Gießen - Hochbauamt -",
+      "title": "Germany – Lift installation work – Neubau Werkstattgebäude Theodor-Litt-Schule, Ringallee 62, 35390 Gießen",
+      "cpv": "45313100",
+      "cpv_all": [
+        "45313100",
+        "42416100"
+      ],
+      "cpv_division": "42",
+      "winners": [
+        "KONE GmbH"
+      ],
+      "awarded_value": 67663.59,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/839340-2026"
+    },
+    {
+      "notice_number": "839737-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "title": "Germany – Railways traffic-control equipment – Montage Zentralblockmodul ZBS 600",
+      "cpv": "34632000",
+      "cpv_all": [
+        "34632000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Siemens Mobility GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/839737-2026"
+    },
+    {
+      "notice_number": "841705-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "DB Regio AG (Bukr 12)",
+      "title": "Germany – Parts of locomotives or rolling stock – Originalersatzteile_Wagenübergänge inkl. Anbauteile",
+      "cpv": "34631000",
+      "cpv_all": [
+        "34631000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Hübner GmbH & Co. KG"
+      ],
+      "awarded_value": 25000000.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/841705-2026"
+    },
+    {
+      "notice_number": "840070-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Universitätsstadt Tübingen - Zentrale Vergabestelle",
+      "title": "Germany – Installation of fitted kitchens – Lehrküchen I Aufstockung u. Sanierung Walter-Erbe-Schule Tübingen",
+      "cpv": "45421151",
+      "cpv_all": [
+        "45421151",
+        "39141000",
+        "39141100",
+        "39141400",
+        "39141500",
+        "39160000",
+        "39314000",
+        "39711360",
+        "39711361",
+        "39711362",
+        "39711400",
+        "39711420",
+        "39713100",
+        "42214100",
+        "42959000"
+      ],
+      "cpv_division": "42",
+      "winners": [
+        "PROHOGA GmbH & Co. KG"
+      ],
+      "awarded_value": 153360.09,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/840070-2026"
+    },
+    {
+      "notice_number": "841094-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "DB RegioNetz Infrastruktur GmbH (Bukr 76)",
+      "title": "Germany – Electrical signalling equipment for railways – Neubau ESTW-R Bad Mergentheim (ZSB2000) Fa. Scheidt&Bachmann GmbH",
+      "cpv": "34632200",
+      "cpv_all": [
+        "34632200"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Scheidt & Bachmann Signalling - Systems GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/841094-2026"
+    },
+    {
+      "notice_number": "842805-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "title": "Germany – Electrical installations for railways – ESTW Gießen 2.BS: Vergabe der Sicherungsanlagen",
+      "cpv": "34632300",
+      "cpv_all": [
+        "34632300",
+        "34632100",
+        "34632200"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Hitachi Rail GTS Deutschland GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/842805-2026"
+    },
+    {
+      "notice_number": "842753-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Landratsamt Miltenberg",
+      "title": "Germany – Heavy-duty motor vehicles – Lieferung und Ausbau eines gebrauchten Wechselladers nach DIN 14505",
+      "cpv": "34140000",
+      "cpv_all": [
+        "34140000",
+        "34144000",
+        "34144200"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "IVECO Deutschland AG"
+      ],
+      "awarded_value": 157913.0,
+      "value_basis": "tender-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/842753-2026"
+    },
+    {
+      "notice_number": "841408-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "GfA A.d.ö.R",
+      "title": "Germany – Condenser air-cooling systems – Luftgekühlter Kondensator",
+      "cpv": "42113130",
+      "cpv_all": [
+        "42113130"
+      ],
+      "cpv_division": "42",
+      "winners": [
+        "MetaloViana, Metalrgica de Viana, S.A."
+      ],
+      "awarded_value": 7600000.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/841408-2026"
+    },
+    {
+      "notice_number": "842211-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "title": "Germany – Electrical installations for railways – Neubau_ESTW Grunewald_SimisD",
+      "cpv": "34632300",
+      "cpv_all": [
+        "34632300",
+        "34632100",
+        "34632200"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Siemens Mobility GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/842211-2026"
+    },
+    {
+      "notice_number": "841238-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Landeshauptstadt München, Baureferat",
+      "title": "Germany – Waste and rubbish containers and bins – Lieferung von Abfallbehältern",
+      "cpv": "34928480",
+      "cpv_all": [
+        "34928480"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "ESE GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/841238-2026"
+    },
+    {
+      "notice_number": "841785-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Universitätsklinikum Aachen AöR",
+      "title": "Germany – Linear accelerators – Linearbeschleuniger inkl. Vollwartungsvertrag für die ersten 5 Jahre",
+      "cpv": "31643100",
+      "cpv_all": [
+        "31643100"
+      ],
+      "cpv_division": "31",
+      "winners": [
+        "Elekta GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/841785-2026"
+    },
+    {
+      "notice_number": "840156-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Landkreis Goslar",
+      "title": "Germany – Motor vehicles – Aufbau als Tanklöschfahrzeuge",
+      "cpv": "34100000",
+      "cpv_all": [
+        "34100000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Ziegler Feuerwerkgerätetechnik GmbH&Co KG"
+      ],
+      "awarded_value": 579920.0,
+      "value_basis": "tender-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/840156-2026"
+    },
+    {
+      "notice_number": "840355-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "DB RegioNetz Infrastruktur GmbH (Bukr 76)",
+      "title": "Germany – Electrical signalling equipment for railways – Erneuerung ESTW BUS Strecken 5700 und 5720",
+      "cpv": "34632200",
+      "cpv_all": [
+        "34632200"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Siemens Mobility GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/840355-2026"
+    },
+    {
+      "notice_number": "840452-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Jenaer Bäder und Freizeit GmbH",
+      "title": "Germany – Construction work for swimming pool – Freizeitbad GalaxSea Jena - Energetische Sanierung - Los 8: Dachabdichtung",
+      "cpv": "45212212",
+      "cpv_all": [
+        "45212212",
+        "45261410",
+        "45261200",
+        "45261300",
+        "45321000",
+        "42521000",
+        "44115400"
+      ],
+      "cpv_division": "42",
+      "winners": [
+        "Holl Flachdachbau GmbH & Co. KG"
+      ],
+      "awarded_value": 151793.5,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/840452-2026"
+    },
+    {
+      "notice_number": "842734-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Region Hannover",
+      "title": "Germany – Road signs – Lieferung von Verkehrszeichen an die SM Burgwedel und SM Ronnenberg, Rahmenvertrag 2027-2029",
+      "cpv": "34992200",
+      "cpv_all": [
+        "34992200"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Ausbau Mügeln GmbH"
+      ],
+      "awarded_value": 574976.35,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/842734-2026"
+    },
+    {
+      "notice_number": "841638-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Stadt Marl - Amt für Klimaschutz und Nachhaltigkeit - Zentrale Vergabestelle",
+      "title": "Germany – Transport equipment and auxiliary products to transportation – Beschaffung einer Midi-Kompaktkehrmaschine für den TB 3 des Zentralen Betriebshofes der Stadt Marl",
+      "cpv": "34000000",
+      "cpv_all": [
+        "34000000",
+        "34144430"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Frissen GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/841638-2026"
+    },
+    {
+      "notice_number": "841881-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Landratsamt Eichstätt",
+      "title": "Germany – Metal-working machining centre – CNC 5-Achs-Simultan-Fräsmaschine",
+      "cpv": "42638000",
+      "cpv_all": [
+        "42638000",
+        "42630000",
+        "42600000"
+      ],
+      "cpv_division": "42",
+      "winners": [
+        "DMG MORI Technium Europe GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/841881-2026"
+    },
+    {
+      "notice_number": "839849-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Kreisverwaltung Kleve",
+      "title": "Germany – Rescue vehicles – Beschaffung Grundfahrzeuge für RTW",
+      "cpv": "34114110",
+      "cpv_all": [
+        "34114110"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Mercedes-Benz AG Mercedes-Benz Vertrieb Deutschland"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/839849-2026"
+    },
+    {
+      "notice_number": "840352-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Stadt Bad Homburg v. d. Höhe - Der Magistrat, Fachbereich Recht - Vergabestelle -",
+      "title": "Germany – Sewage plant equipment – Neubau KA Ober-Eschbach, Zulaufpumpwerk VE03_13 - Maschinentechnische Ausrüstung",
+      "cpv": "45252130",
+      "cpv_all": [
+        "45252130",
+        "45232431",
+        "42122220",
+        "44115100"
+      ],
+      "cpv_division": "42",
+      "winners": [
+        "ELIQUO KGSTULZ GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/840352-2026"
+    },
+    {
+      "notice_number": "840435-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Landkreis Havelland - Der Landrat -",
+      "title": "Germany – Financial leasing services – Rahmenvereinbarung über das Leasing von Fahrrädern für die Mitarbeitenden des Landkreises Havelland, der Städte Nauen und Falkensee sowie der Gemeinde Wustermark",
+      "cpv": "66114000",
+      "cpv_all": [
+        "66114000",
+        "34422000",
+        "34431000",
+        "37400000",
+        "50100000",
+        "66000000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Ride Mobility GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/840435-2026"
+    },
+    {
+      "notice_number": "840488-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Technische Hochschule Wildau",
+      "title": "Germany – Laboratory, optical and precision equipments (excl. glasses) – Beschaffung von Labor-, Mess- und Analysegeräten",
+      "cpv": "38000000",
+      "cpv_all": [
+        "38000000",
+        "38433000",
+        "42510000",
+        "42980000",
+        "38342000",
+        "38434000",
+        "38636000",
+        "38425700",
+        "38970000"
+      ],
+      "cpv_division": "42",
+      "winners": [
+        "Bruker BioSpin GmbH & Co. KG",
+        "LAT - Labor- und Analysen-Technik GmbH",
+        "BMG LABTECH GmbH",
+        "KRÜSS GmbH",
+        "ATV Systems GmbH",
+        "Thorlabs GmbH"
+      ],
+      "awarded_value": 551445.04,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/840488-2026"
+    },
+    {
+      "notice_number": "839395-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Gemeindeverwaltung Hörsel OT Hörselgau Waltershäuser Straße 16a 99880 Hörsel",
+      "title": "Germany – Firefighting vehicles – Tragkraftspritzenfahrzeug TSF-W",
+      "cpv": "34144210",
+      "cpv_all": [
+        "34144210"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Rosenbauer Deutschland GmbH"
+      ],
+      "awarded_value": 241145.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/839395-2026"
+    },
+    {
+      "notice_number": "839496-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Universität der Bundeswehr München",
+      "title": "Germany – Generators – Impulsspannungsprüfsystem",
+      "cpv": "31120000",
+      "cpv_all": [
+        "31120000",
+        "38900000"
+      ],
+      "cpv_division": "31",
+      "winners": [
+        "HIGHVOLT Prüftechnik Dresden GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/839496-2026"
+    },
+    {
+      "notice_number": "839638-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Pfalzklinikum für Psychiatrie und Neurologie AdöR - Bau- und Flächenmanagement",
+      "title": "Germany – Construction work – VWR43_Erweiterung Jugendmaßregelvollzug",
+      "cpv": "45000000",
+      "cpv_all": [
+        "45000000",
+        "45310000",
+        "45315100",
+        "45315600",
+        "45311200",
+        "45315300",
+        "09330000",
+        "31154000",
+        "45312310"
+      ],
+      "cpv_division": "31",
+      "winners": [
+        "Rud. Otto Meyer Technik GmbH & Co.KG"
+      ],
+      "awarded_value": 1011997.69,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/839638-2026"
+    },
+    {
+      "notice_number": "841144-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Zentrale Vergabestelle - Kooperation Landkreis Lüneburg - Harburg",
+      "title": "Germany – Firefighting vehicles – Lieferung von zwei Tragkraftspritzenfahrzeugen-Wasser (TSF-W) nach DIN 14530-17",
+      "cpv": "34144210",
+      "cpv_all": [
+        "34144210"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Schmitz Feuerwehrtechnik"
+      ],
+      "awarded_value": 259000.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/841144-2026"
+    },
+    {
+      "notice_number": "841368-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Stadt Erlangen - Zentrale Vergabestelle",
+      "title": "Germany – Training aids and devices – Schulungsstand und Funktionsmodelle",
+      "cpv": "39162200",
+      "cpv_all": [
+        "39162200",
+        "34300000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Dr. Ing. Paul Christiani Gmbh & Co. KG"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/841368-2026"
+    },
+    {
+      "notice_number": "839931-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Freistaat Bayern, vertreten durch die Universität Erlangen-Nürnberg",
+      "title": "Germany – Scanning electron microscopes – Elektronenstrahllithografie",
+      "cpv": "38511100",
+      "cpv_all": [
+        "38511100",
+        "31712100"
+      ],
+      "cpv_division": "31",
+      "winners": [
+        "Raith GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/839931-2026"
+    },
+    {
+      "notice_number": "839681-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Stadt Leinfelden-Echterdingen, Amt für Hochbau",
+      "title": "Germany – Speed camera equipment – LE - Beschaffung einer semistationären Geschwindigkeitsüberwachungsanlage (Messanhänger)",
+      "cpv": "34971000",
+      "cpv_all": [
+        "34971000",
+        "34970000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Jenoptik AG"
+      ],
+      "awarded_value": 277365.4,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/839681-2026"
+    },
+    {
+      "notice_number": "842151-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Rheingau-Taunus-Kreis",
+      "title": "Germany – Motor vehicles – Ersatzbeschaffung Kommunalfahrzeug",
+      "cpv": "34100000",
+      "cpv_all": [
+        "34100000",
+        "34220000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Bernd Jacobi GmbH"
+      ],
+      "awarded_value": 315713.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/842151-2026"
+    },
+    {
+      "notice_number": "842297-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Kreis Wesel - Der Landrat - - Zentrale Vergabestelle-",
+      "title": "Germany – Utility vehicles – Ersatzbeschaffung Unimog U430 mit Anbauteilen und Blinkanlage",
+      "cpv": "34144700",
+      "cpv_all": [
+        "34144700"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "RKF-Bleses GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/842297-2026"
+    },
+    {
+      "notice_number": "841458-2026",
+      "publication_date": "2026-12-03",
+      "buyer": "Verband Region Stuttgart, Körperschaft des öffentlichen Rechts",
+      "title": "Germany – Consultative engineering and construction services – Fachbegleitung Designumsetzung & Bemusterung von Schienenfahrzeugen für die S-Bahn Stuttgart",
+      "cpv": "71310000",
+      "cpv_all": [
+        "71310000",
+        "71300000",
+        "34600000",
+        "79930000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Tricon AG"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/841458-2026"
+    },
+    {
+      "notice_number": "836432-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Stadtwerke Marburg GmbH",
+      "title": "Germany – Electric buses – Lieferung elektrisch betriebene Stadtlienbusse inkl. Ladetechnik",
+      "cpv": "34144910",
+      "cpv_all": [
+        "34144910"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Daimler Buses GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/836432-2026"
+    },
+    {
+      "notice_number": "836969-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Energieservice Westfalen Weser GmbH",
+      "title": "Germany – Generating sets – BHKW-Bedarf",
+      "cpv": "31121000",
+      "cpv_all": [
+        "31121000"
+      ],
+      "cpv_division": "31",
+      "winners": [
+        "EC Power GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/836969-2026"
+    },
+    {
+      "notice_number": "837150-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Stadt Solingen",
+      "title": "Germany – Installation work of refrigeration equipment – GS Schützenstraße, Schützenstraße 205, 42651 Solingen - Sanierung und Erweiterung - küchentechnische Einrichtung",
+      "cpv": "45331231",
+      "cpv_all": [
+        "45331231",
+        "31600000",
+        "39220000",
+        "39312000",
+        "39312200",
+        "42510000",
+        "45330000",
+        "45331230"
+      ],
+      "cpv_division": "31",
+      "winners": [
+        "Kettel Großküchen GmbH"
+      ],
+      "awarded_value": 101032.9,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/837150-2026"
+    },
+    {
+      "notice_number": "838297-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Bundeswehr-Dienstleistungszentrum Kiel",
+      "title": "Germany – Marine fenders – 7 Fender und 7 Kontergewichtsets",
+      "cpv": "34516000",
+      "cpv_all": [
+        "34516000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "ShibataFenderTeam"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/838297-2026"
+    },
+    {
+      "notice_number": "836808-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Wissenschaftsstadt Darmstadt vertr. durch Darmstädter Stadtentwicklungs GmbH & Co.KG (DSE)",
+      "title": "Germany – Transformer substation – Neubau Berufsfeuerwehr Nord - Trafostation",
+      "cpv": "45232221",
+      "cpv_all": [
+        "45232221",
+        "31682300",
+        "31682540",
+        "45315500",
+        "45315700",
+        "45317200",
+        "45317300"
+      ],
+      "cpv_division": "31",
+      "winners": [
+        "Omexom Frankenluk GmbH"
+      ],
+      "awarded_value": 465352.07,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/836808-2026"
+    },
+    {
+      "notice_number": "836030-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Stadt Eschweiler",
+      "title": "Germany – Road sweepers – Lieferung einer neuen Kompaktkehrmaschine mit 3-Besen-System und Sinkkastenreiniger, Zulässiges Gesamtgewicht 5000 kg",
+      "cpv": "34921100",
+      "cpv_all": [
+        "34921100",
+        "34100000",
+        "34144431"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "RKF- Bleses GmbH"
+      ],
+      "awarded_value": 264589.82,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/836030-2026"
+    },
+    {
+      "notice_number": "835664-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Kommunale Energieverwertung Schwaben gKU",
+      "title": "Germany – Construction work for sewage pipes – BvA: Energieverwertung Schwaben gKU, Druckleitung, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude",
+      "cpv": "45232440",
+      "cpv_all": [
+        "45232440",
+        "45231300",
+        "45232400",
+        "42131220",
+        "44163111",
+        "45232451",
+        "42130000",
+        "45252100",
+        "42122220"
+      ],
+      "cpv_division": "42",
+      "winners": [
+        "Max Wild GmbH"
+      ],
+      "awarded_value": 259227.26,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/835664-2026"
+    },
+    {
+      "notice_number": "836868-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "DESY",
+      "title": "Germany – Laboratory, optical and precision equipments (excl. glasses) – Motion System for Laser Ablation",
+      "cpv": "38000000",
+      "cpv_all": [
+        "38000000",
+        "42000000"
+      ],
+      "cpv_division": "42",
+      "winners": [
+        "LAB Motion Systems"
+      ],
+      "awarded_value": 229675.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/836868-2026"
+    },
+    {
+      "notice_number": "836936-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Landesstraßenbaubehörde Sachsen-Anhalt Zentrale",
+      "title": "Germany – Winter-maintenance vehicles – Lieferung und Montage von 2 Stück Aufsatzstreuautomaten für LKW",
+      "cpv": "34143000",
+      "cpv_all": [
+        "34143000"
+      ],
+      "cpv_division": "34",
+      "winners": [],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/836936-2026"
+    },
+    {
+      "notice_number": "837240-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "RhönEnergie Bus GmbH",
+      "title": "Germany – Low-floor buses – REB_Ersatz Rückläufer",
+      "cpv": "34121400",
+      "cpv_all": [
+        "34121400",
+        "34121000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Daimler Buses GmbH"
+      ],
+      "awarded_value": 1510000.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/837240-2026"
+    },
+    {
+      "notice_number": "837318-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Landkreis Goslar",
+      "title": "Germany – Chassis bodies – Ersatzbeschaffung von 7 Rettungswagen",
+      "cpv": "34139200",
+      "cpv_all": [
+        "34139200"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "BINZ Ambulance- und Umwelttechnik GmbH",
+        "Ambulanz Mobile GmbH & Co. KG"
+      ],
+      "awarded_value": 1765692.39,
+      "value_basis": "tender-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/837318-2026"
+    },
+    {
+      "notice_number": "837312-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Fraunhofer-Gesellschaft, Einkauf B12",
+      "title": "Germany – Miscellaneous general and special-purpose machinery – CNC-Fräsroboterzelle - PR1313652-2720- W",
+      "cpv": "42900000",
+      "cpv_all": [
+        "42900000"
+      ],
+      "cpv_division": "42",
+      "winners": [
+        "ibs Automation GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/837312-2026"
+    },
+    {
+      "notice_number": "838546-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
+      "title": "Germany – Minibuses – Vierunddreißig (34) neue Minibusse (Social Taxis) mit Rollstuhllift inkl. optionaler Aufstockung um zehn (10) weitere neue Minibusse (Social Taxis) mit Rollstuhllift",
+      "cpv": "34114400",
+      "cpv_all": [
+        "34114400",
+        "34115200",
+        "34121000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Omnibusbetrieb Steinborn GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/838546-2026"
+    },
+    {
+      "notice_number": "838612-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "title": "Germany – Electrical signalling equipment for railways – Neubau_ESTW-A_Wolfgang/Rauschwald incl. Anpassung Hanau Nordseite und Langenselbold und BZ",
+      "cpv": "34632200",
+      "cpv_all": [
+        "34632200"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Hitachi Rail GTS Deutschland GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/838612-2026"
+    },
+    {
+      "notice_number": "839055-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Gemeinde Bobritzsch-Hilbersdorf",
+      "title": "Germany – Firefighting vehicles – Löschgruppenfahrzeug LF 20 für die Gemeinde Bobritzsch-Hilbersdorf",
+      "cpv": "34144210",
+      "cpv_all": [
+        "34144210",
+        "34144213",
+        "35000000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Albert Ziegler GmbH",
+        "G.B.S. Handelsgesellschaft mbH"
+      ],
+      "awarded_value": 494238.62,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/839055-2026"
+    },
+    {
+      "notice_number": "837694-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "EWN Entsorgungswerk für Nuklearanlagen GmbH",
+      "title": "Germany – Skip loaders – Lieferung eines Hydraulikbaggers",
+      "cpv": "34142200",
+      "cpv_all": [
+        "34142200",
+        "43260000",
+        "43261000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Zeppelin Baumaschinen GmbH"
+      ],
+      "awarded_value": 282000.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/837694-2026"
+    },
+    {
+      "notice_number": "837702-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Busservice Watzinger GmbH & Co. KG",
+      "title": "Germany – Electric buses – Beschaffung von 4 Solobussen mit Elektroantrieb und 6 Gelenkbussen mit Elektroantrieb",
+      "cpv": "34144910",
+      "cpv_all": [
+        "34144910"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Daimler Buses GmbH"
+      ],
+      "awarded_value": 8322000.0,
+      "value_basis": "tender-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/837702-2026"
+    },
+    {
+      "notice_number": "837928-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Verbandsgemeindeverwaltung Trier-Land",
+      "title": "Germany – Miscellaneous cleaning machines – Neubau Brandschutz- und Ausbildungszentrums (BAZ) am Standort Newel",
+      "cpv": "42995000",
+      "cpv_all": [
+        "42995000",
+        "35110000",
+        "42997200",
+        "44482100",
+        "35111000"
+      ],
+      "cpv_division": "42",
+      "winners": [
+        "RUD. PREY Maschinenbau GmbH & Co. KG"
+      ],
+      "awarded_value": 116973.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/837928-2026"
+    },
+    {
+      "notice_number": "837485-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Gemeinde Schkopau",
+      "title": "Germany – Water-tender vehicles – TLF 4000 Staffel",
+      "cpv": "34144212",
+      "cpv_all": [
+        "34144212"
+      ],
+      "cpv_division": "34",
+      "winners": [],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/837485-2026"
+    },
+    {
+      "notice_number": "837127-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Landratsamt Eichstätt",
+      "title": "Germany – Fire-alarm system installation work – Brandmeldeanlage",
+      "cpv": "45312100",
+      "cpv_all": [
+        "45312100",
+        "45311000",
+        "31625200"
+      ],
+      "cpv_division": "31",
+      "winners": [
+        "Sauter Elektrotechnik GmbH & Co. KG"
+      ],
+      "awarded_value": 130071.58,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/837127-2026"
+    },
+    {
+      "notice_number": "835921-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Polizeiinspektion Zentrale Dienste Sachsen-Anhalt",
+      "title": "Germany – Electrical machinery, apparatus, equipment and consumables; lighting – NetApp Tech Refresh",
+      "cpv": "31000000",
+      "cpv_all": [
+        "31000000"
+      ],
+      "cpv_division": "31",
+      "winners": [
+        "Cancom GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/835921-2026"
+    },
+    {
+      "notice_number": "835413-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Landesstraßenbaubehörde Sachsen-Anhalt Zentrale",
+      "title": "Germany – Electric vehicles – Lieferung von 2 Stück PKW auf Leasingbasis (Elektrofahrzeuge)",
+      "cpv": "34144900",
+      "cpv_all": [
+        "34144900"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Voets Autozentrum Magdeburg Süd"
+      ],
+      "awarded_value": 17341.58,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/835413-2026"
+    },
+    {
+      "notice_number": "835484-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "title": "Germany – Electrical signalling equipment for railways – Neubau_ESTW_iUZ_SIMIS D_Bonn Hbf",
+      "cpv": "34632200",
+      "cpv_all": [
+        "34632200",
+        "34632100",
+        "34632300"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Siemens Mobility GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/835484-2026"
+    },
+    {
+      "notice_number": "838658-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Landesstraßenbaubehörde Sachsen-Anhalt Zentrale",
+      "title": "Germany – Passenger cars – Lieferung von 12 Stück PKW auf Leasingbasis (allg. Dienstbetrieb)",
+      "cpv": "34110000",
+      "cpv_all": [
+        "34110000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Voets Autozentrum Magdeburg Süd"
+      ],
+      "awarded_value": 107290.08,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/838658-2026"
+    },
+    {
+      "notice_number": "838380-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Freistaat Bayern, vertreten durch das Logistikzentrum der Bayerischen Polizei (LZBP)",
+      "title": "Germany – Motor vehicles – Kauf von vier Pick-Ups für das Drohnenkompetenz- und Abwehrzentrum der Bayerischen Polizei",
+      "cpv": "34100000",
+      "cpv_all": [
+        "34100000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "EDAG Engineering GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/838380-2026"
+    },
+    {
+      "notice_number": "839032-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "RhönEnergie Bus GmbH",
+      "title": "Germany – Low-floor buses – REB_Schüler_LK Fulda",
+      "cpv": "34121400",
+      "cpv_all": [
+        "34121400",
+        "34121000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Daimler Buses GmbH"
+      ],
+      "awarded_value": 2696000.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/839032-2026"
+    },
+    {
+      "notice_number": "836018-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "VGF Verkehrsgesellschaft Region Fulda mbH",
+      "title": "Germany – Low-floor buses – VGF_MKK_ELEKTRO",
+      "cpv": "34121400",
+      "cpv_all": [
+        "34121400",
+        "34121000",
+        "34144910"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "MAN Truck & Bus Deutschland GmbH"
+      ],
+      "awarded_value": 2850000.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/836018-2026"
+    },
+    {
+      "notice_number": "836071-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "VBK - Verkehrsbetriebe Karlsruhe GmbH",
+      "title": "Germany – Public road transport services – V 32-26 KVV Fahrradvermietsystem",
+      "cpv": "60112000",
+      "cpv_all": [
+        "60112000",
+        "34431000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Donkey Republic Admin ApS"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/836071-2026"
+    },
+    {
+      "notice_number": "836300-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Stadt Würzburg",
+      "title": "Germany – Traffic-monitoring equipment – Langzeitanmietung eines Blitz-Anhängers für vier Jahre mit der Option auf zwei zusätzliche Vertragsjahre",
+      "cpv": "34970000",
+      "cpv_all": [
+        "34970000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "JENOPTIK Robot GmbH"
+      ],
+      "awarded_value": 382241.8,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/836300-2026"
+    },
+    {
+      "notice_number": "835732-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Bauwerke Münster GmbH",
+      "title": "Germany – Central-heating installation work – Heizungstechnik - Beachvolleyballhalle Münster - Bauwerke Münster GmbH",
+      "cpv": "45331100",
+      "cpv_all": [
+        "45331100",
+        "42512300",
+        "45315000"
+      ],
+      "cpv_division": "42",
+      "winners": [
+        "Bolte KG"
+      ],
+      "awarded_value": 185661.38,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/835732-2026"
+    },
+    {
+      "notice_number": "836495-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Gemeinde Arnschwang",
+      "title": "Germany – Chassis cabs – Lieferung eines Versorgungs-LKW",
+      "cpv": "34139100",
+      "cpv_all": [
+        "34139100",
+        "34144210"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "MAN Truck & Bus Deutschland GmbH",
+        "Junghanns Fahrzeugbau GmbH & Co. KG"
+      ],
+      "awarded_value": 266480.0,
+      "value_basis": "tender-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/836495-2026"
+    },
+    {
+      "notice_number": "837366-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Landratsamt Ostalbkreis - Zentrale Vergabestelle",
+      "title": "Germany – Motor vehicles – Neuwagenbeschaffung von 3 Kastenwägen",
+      "cpv": "34100000",
+      "cpv_all": [
+        "34100000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "MAN Truck & Bus Deutschland GmbH"
+      ],
+      "awarded_value": 280500.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/837366-2026"
+    },
+    {
+      "notice_number": "836227-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Landkreis Eichsfeld - Zentrale Vergabestelle",
+      "title": "Germany – Financial leasing services – Rahmenvereinbarung Fahrrad-Leasing für tarifl. Beschäftigte",
+      "cpv": "66114000",
+      "cpv_all": [
+        "66114000",
+        "34431000",
+        "34422000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Lease a Bike Deutschland GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/836227-2026"
+    },
+    {
+      "notice_number": "837358-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Mainzer Verkehrsgesellschaft mbH",
+      "title": "Germany – Electrical installation work of transformers – Austausch der Fahrstromtransformatoren in GUW 104, 106, 111 (NEU) - 30027918",
+      "cpv": "45317200",
+      "cpv_all": [
+        "45317200",
+        "31170000",
+        "31100000"
+      ],
+      "cpv_division": "31",
+      "winners": [],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/837358-2026"
+    },
+    {
+      "notice_number": "837448-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Amt Lauenburgische Seen",
+      "title": "Germany – Firefighting vehicles – Tragkraftspritzenfahrzeug-Wasser TSF-W für die Gemeinde Sterley",
+      "cpv": "34144210",
+      "cpv_all": [
+        "34144210",
+        "35110000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "IVECO Deutschland AG",
+        "Ziegler Feuerwehrgerätetechnik GmbH & Co. KG"
+      ],
+      "awarded_value": 223673.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/837448-2026"
+    },
+    {
+      "notice_number": "838971-2026",
+      "publication_date": "2026-12-02",
+      "buyer": "Stadt Karlsruhe Hauptamt",
+      "title": "Germany – Firefighting vehicles – BD26007 Lieferung von einem Fahrgestell und Aufbau für einen Gerätewagen-Rüst für die Feuerwehr Karlsruhe",
+      "cpv": "34144210",
+      "cpv_all": [
+        "34144210",
+        "44482100"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Empl Fahrzeugwerk GmbH",
+        "BTL Feuerwehrtechnik GmbH & Co. KG",
+        "Brandschutz- und Rettungstechnik Mödl GmbH",
+        "Ragnar Solutions GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/838971-2026"
+    },
+    {
+      "notice_number": "835156-2026",
+      "publication_date": "2026-12-01",
+      "buyer": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+      "title": "Germany – Industrial robots – Roboterplattform \"Boston Dynamics Spot\"",
+      "cpv": "42997300",
+      "cpv_all": [
+        "42997300"
+      ],
+      "cpv_division": "42",
+      "winners": [
+        "INTUITIVE ROBOTS"
+      ],
+      "awarded_value": 251927.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/835156-2026"
+    },
+    {
+      "notice_number": "834802-2026",
+      "publication_date": "2026-12-01",
+      "buyer": "Vestische Straßenbahnen GmbH",
+      "title": "Germany – Public-service buses – Lieferung von H2 Niederflur-Linienomnibussen X-Bus Design",
+      "cpv": "34121100",
+      "cpv_all": [
+        "34121100"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Daimler Buses GmbH"
+      ],
+      "awarded_value": 4784000.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/834802-2026"
+    },
+    {
+      "notice_number": "834747-2026",
+      "publication_date": "2026-12-01",
+      "buyer": "Stadt Bad Reichenhall",
+      "title": "Germany – Panel vans – Lieferung eines Einsatzleitwagens ELW 1 nach DIN SPEC 14507-2",
+      "cpv": "34136200",
+      "cpv_all": [
+        "34136200",
+        "34144210",
+        "35111200"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "MAN Truck & Bus Deutschland GmbH",
+        "Funk & Fahrzeugbau Frey GmbH & Co. KG",
+        "Albert Ziegler GmbH"
+      ],
+      "awarded_value": 282235.49,
+      "value_basis": "tender-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/834747-2026"
+    },
+    {
+      "notice_number": "833727-2026",
+      "publication_date": "2026-12-01",
+      "buyer": "Universitätsklinikum Hamburg-Eppendorf",
+      "title": "Germany – Motor vehicles for the transport of goods – Fahrerloses Transportsystem",
+      "cpv": "34130000",
+      "cpv_all": [
+        "34130000",
+        "51511400"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "MLR System"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/833727-2026"
+    },
+    {
+      "notice_number": "834780-2026",
+      "publication_date": "2026-12-01",
+      "buyer": "Kreisverwaltung Dithmarschen - Der Landrat -",
+      "title": "Germany – Firefighting vehicles – Lieferung von neun Rollcontainern mit Beladung",
+      "cpv": "34144210",
+      "cpv_all": [
+        "34144210",
+        "35112000",
+        "34144000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Dönges GmbH & Co. KG"
+      ],
+      "awarded_value": 142367.38,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/834780-2026"
+    },
+    {
+      "notice_number": "832045-2026",
+      "publication_date": "2026-12-01",
+      "buyer": "Vestische Straßenbahnen GmbH",
+      "title": "Germany – Public-service buses – Lieferung von HVO Niederflur-Gelenkomnibussen X-Bus Design",
+      "cpv": "34121100",
+      "cpv_all": [
+        "34121100"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Daimler Buses GmbH"
+      ],
+      "awarded_value": 2880500.0,
+      "value_basis": "total-value",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/832045-2026"
+    },
+    {
+      "notice_number": "831897-2026",
+      "publication_date": "2026-12-01",
+      "buyer": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "title": "Germany – Railways traffic-control equipment – Neubau ESTW-Z L90 Luitpoldhütte, ESTW-A L90 Hiltersdorf und Freihöls",
+      "cpv": "34632000",
+      "cpv_all": [
+        "34632000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Hitachi Rail GTS Deutschland GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/831897-2026"
+    },
+    {
+      "notice_number": "832440-2026",
+      "publication_date": "2026-12-01",
+      "buyer": "Hamburger Energiewerke GmbH",
+      "title": "Germany – Construction works for power plants and heating plants – Wärmepumpenmodule TITRA Los 1",
+      "cpv": "45251000",
+      "cpv_all": [
+        "45251000",
+        "42511110"
+      ],
+      "cpv_division": "42",
+      "winners": [
+        "Everllence SE"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/832440-2026"
+    },
+    {
+      "notice_number": "832694-2026",
+      "publication_date": "2026-12-01",
+      "buyer": "Generalzolldirektion Zentrale Beschaffungsstelle der Bundesfinanzverwaltung",
+      "title": "Germany – Tyres for heavy/light-duty vehicles – Reifen für Nutz- und Mehrzweckfahrzeuge",
+      "cpv": "34350000",
+      "cpv_all": [
+        "34350000"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Continental Reifen Deutschland"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/832694-2026"
+    },
+    {
+      "notice_number": "833000-2026",
+      "publication_date": "2026-12-01",
+      "buyer": "Technische Universität Dresden, Dezernat Finanzen und Beschaffung, Sachgebiet Zentrale Beschaffung und Anlagenbuchhaltung",
+      "title": "Germany – Test benches – Maritimer 2-Achs-Prüfstand mit Klima-Wechsel-Korrosionskonditionierung",
+      "cpv": "34328100",
+      "cpv_all": [
+        "34328100"
+      ],
+      "cpv_division": "34",
+      "winners": [
+        "Hegewald & Peschke MPT GmbH"
+      ],
+      "awarded_value": null,
+      "value_basis": null,
+      "currency": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/833000-2026"
+    }
+  ]
+}

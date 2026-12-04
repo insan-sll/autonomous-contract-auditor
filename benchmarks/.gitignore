@@ -1,0 +1,8 @@
+# Downloaded corpora (third-party PDFs and test files): re-fetched by scripts/fetch_public_corpora.py
+data/public_benchmarks/*
+!data/public_benchmarks/manifest.json
+!data/public_benchmarks/ted/
+data/public_benchmarks/ted/*
+!data/public_benchmarks/ted/deu_industrial_awards.json
+!data/public_benchmarks/ted/deu_industrial_awards.csv
+__pycache__/

@@ -1,0 +1,449 @@
+{
+  "retrieved_at": "2026-12-04T09:54:10+00:00",
+  "oem_aeb": [
+    {
+      "file": "siemens_gpc_en.pdf",
+      "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:f86ac493-5f20-4a2b-b644-286ad4e9d91c/20260122-Siemens-Cond-of-Purchase-EN-20251001.pdf",
+      "ok": true,
+      "bytes": 234778,
+      "pages": 5,
+      "sha256": "20725d71869772aa30d0ed9de304eb379480a7210fc58ee82afa0089e25afc90"
+    },
+    {
+      "file": "bosch_germany_en.pdf",
+      "url": "https://assets.bosch.com/media/global/bosch_group/purchasing_and_logistics/information_for_business_partners/downloads/purchasing_docs/terms_and_conditions/europe_middle_east/germany_en.pdf",
+      "ok": true,
+      "bytes": 240939,
+      "pages": 5,
+      "sha256": "4be2c3068e6511e7284ad90ba1d74d1d1153738213cdc5921e754020cee3d5a7"
+    },
+    {
+      "file": "bmw_production_ipc_en.pdf",
+      "url": "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/responsibility/downloads/en/2025/BMW_Group_International_Terms_and_Conditions_for_the_Purchase_of_Production_Materials_and_Automotive_Components.pdf",
+      "ok": true,
+      "bytes": 665664,
+      "pages": 21,
+      "sha256": "1dca9e82ec2f02b8582e2bdf0b31e7aee2606c849bc221ef96ef0366a2ed2402",
+      "source": "saved by hand from the URL; scripted request blocked"
+    },
+    {
+      "file": "mercedes_mbst_2025_en.pdf",
+      "url": "https://docmaster.supplier.mercedes-benz.com/DMPublic/en/doc/ALD00002454.2025-04.EN.pdf",
+      "ok": true,
+      "bytes": 505910,
+      "pages": 75,
+      "sha256": "5a06dcc08889991990ede4bf2b45d4af988cffa986dfdde5f7f0f7b9f7e3cc28"
+    },
+    {
+      "file": "mercedes_aeb_2026_de.pdf",
+      "url": "https://docmaster.supplier.mercedes-benz.com/DMPublic/en/doc/NP.20.10.100.2026-09.DE.pdf",
+      "ok": true,
+      "bytes": 98194,
+      "pages": 3,
+      "sha256": "52f4a26c5c1a4fed4613302429fb40967d131953c1f6fdbc187debc006a4fa02"
+    },
+    {
+      "file": "zeiss_purchase_terms_en.pdf",
+      "url": "https://asset-downloads.zeiss.com/catalogs/download/cco2/6101d64a-86c8-48e3-9a06-815d67965803/CZI_purchase_terms_V2.1.1.pdf",
+      "ok": true,
+      "bytes": 265329,
+      "pages": 6,
+      "sha256": "18a56615c6847d9c93ebaa92e668e73a73254abb42ab7a4bd30446f2ca074f82"
+    }
+  ],
+  "zugferd": [
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_1_Teilrechnung.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_1_Teilrechnung.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_2_Teilrechnung.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_2_Teilrechnung.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_AbweichenderZahlungsempf.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_AbweichenderZahlungsempf.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_Betriebskostenabrechnung.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Betriebskostenabrechnung.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_Einfach.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Einfach.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_Elektron.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Elektron.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_ElektronischeAdresse.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_ElektronischeAdresse.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_Gutschrift.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Gutschrift.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_Haftpflichtversicherung_Versicherungssteuer.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Haftpflichtversicherung_Versicherungssteuer.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_Innergemeinschaftliche_Lieferungen.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Innergemeinschaftliche_Lieferungen.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_Kraftfahrversicherung_Bruttopreise.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Kraftfahrversicherung_Bruttopreise.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_Miete.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Miete.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_OEPNV.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_OEPNV.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_Physiotherapeut.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Physiotherapeut.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_Rabatte.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Rabatte.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_RechnungsUebertragung.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_RechnungsUebertragung.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_Rechnungskorrektur.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Rechnungskorrektur.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_Reisekostenabrechnung.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Reisekostenabrechnung.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_SEPA_Prenotification.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_SEPA_Prenotification.pdf"
+    },
+    {
+      "file": "intarsys__zugferd_2p0_EN16931_Sachversicherung_berechneter_Steuersatz.pdf",
+      "source": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Sachversicherung_berechneter_Steuersatz.pdf"
+    },
+    {
+      "file": "FNFE-factur-x-examples__Avoir_FR_type381_BASIC.pdf",
+      "source": "ZUGFeRDv2/correct/FNFE-factur-x-examples/Avoir_FR_type381_BASIC.pdf"
+    },
+    {
+      "file": "FNFE-factur-x-examples__Facture_DOM_BASICWL.pdf",
+      "source": "ZUGFeRDv2/correct/FNFE-factur-x-examples/Facture_DOM_BASICWL.pdf"
+    },
+    {
+      "file": "FNFE-factur-x-examples__Facture_DOM_MINIMUM.pdf",
+      "source": "ZUGFeRDv2/correct/FNFE-factur-x-examples/Facture_DOM_MINIMUM.pdf"
+    },
+    {
+      "file": "FNFE-factur-x-examples__Facture_FR_BASICWL.pdf",
+      "source": "ZUGFeRDv2/correct/FNFE-factur-x-examples/Facture_FR_BASICWL.pdf"
+    },
+    {
+      "file": "FNFE-factur-x-examples__Facture_FR_MINIMUM.pdf",
+      "source": "ZUGFeRDv2/correct/FNFE-factur-x-examples/Facture_FR_MINIMUM.pdf"
+    },
+    {
+      "file": "FNFE-factur-x-examples__Facture_UE_BASICWL.pdf",
+      "source": "ZUGFeRDv2/correct/FNFE-factur-x-examples/Facture_UE_BASICWL.pdf"
+    },
+    {
+      "file": "FNFE-factur-x-examples__Facture_UE_MINIMUM.pdf",
+      "source": "ZUGFeRDv2/correct/FNFE-factur-x-examples/Facture_UE_MINIMUM.pdf"
+    },
+    {
+      "file": "Mustangproject__MustangGnuaccountingBeispielRE-20190610_507.pdf",
+      "source": "ZUGFeRDv2/correct/Mustangproject/MustangGnuaccountingBeispielRE-20190610_507.pdf"
+    },
+    {
+      "file": "Mustangproject__MustangGnuaccountingBeispielRE-20201121_508.pdf",
+      "source": "ZUGFeRDv2/correct/Mustangproject/MustangGnuaccountingBeispielRE-20201121_508.pdf"
+    },
+    {
+      "file": "Mustangproject__MustangGnuaccountingBeispielRE-20201121_508_withBOM.pdf",
+      "source": "ZUGFeRDv2/correct/Mustangproject/MustangGnuaccountingBeispielRE-20201121_508_withBOM.pdf"
+    }
+  ],
+  "xrechnung": [
+    {
+      "file": "01.01a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.01a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.01a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.01a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.02a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.02a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.02a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.02a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.03a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.03a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.03a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.03a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.04a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.04a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.04a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.04a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.05a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.05a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.05a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.05a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.06a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.06a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.06a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.06a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.07a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.07a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.07a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.07a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.08a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.08a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.08a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.08a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.09a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.09a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.09a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.09a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.10a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.10a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.10a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.10a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.11a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.11a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.11a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.11a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.12a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.12a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.12a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.12a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.13a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.13a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.13a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.13a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.14a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.14a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.14a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.14a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.15a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.15a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.15a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.15a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.17a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.17a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.17a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.17a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.18a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.18a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.18a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.18a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.19a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.19a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.19a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.19a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.20a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.20a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.20a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.20a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "01.21a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/01.21a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "01.21a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/01.21a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "02.01a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/02.01a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "02.01a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/02.01a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "02.02a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/02.02a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "02.02a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/02.02a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "02.03a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/02.03a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "02.03a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/02.03a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "02.04a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/02.04a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "02.04a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/02.04a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "02.05a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/02.05a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "02.05a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/02.05a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "02.06a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/02.06a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "02.06a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/02.06a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "03.01a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/03.01a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "03.01a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/03.01a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "03.02a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/03.02a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "03.02a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/03.02a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "03.03a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/03.03a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "03.03a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/03.03a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "03.04a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/03.04a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "03.04a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/03.04a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "03.05a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/03.05a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "03.05a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/03.05a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "03.06a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/03.06a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "03.06a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/03.06a-INVOICE_uncefact.xml"
+    },
+    {
+      "file": "03.07a-INVOICE_ubl.xml",
+      "source": "src/test/business-cases/standard/03.07a-INVOICE_ubl.xml"
+    },
+    {
+      "file": "03.07a-INVOICE_uncefact.xml",
+      "source": "src/test/business-cases/standard/03.07a-INVOICE_uncefact.xml"
+    }
+  ],
+  "zugferd_commit": "02d4b5684738cb2d9faac2cec6599dc0e86c16d5",
+  "xrechnung_commit": "1ce1dafffd035e5ce59a7ab0d3bf44ac14af16c9",
+  "ted": {
+    "ok": true,
+    "notices": 100,
+    "total_matching": 47424
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "source": "https://api.ted.europa.eu/v3/notices/search",
+  "query": "buyer-country=DEU AND notice-type=can-standard AND classification-cpv IN (31000000 34000000 42000000) SORT BY publication-date DESC",
+  "retrieved_at": "2026-12-04T09:56:02+00:00",
+  "notices": 100,
+  "total_matching": 47424,
+  "window": {
+    "from": "2026-12-01",
+    "to": "2026-12-04"
+  },
+  "valued_notices": 51,
+  "unvalued_notices": 49,
+  "total_awarded_eur": 92412559.81,
+  "median_award_eur": 315713.0,
+  "largest_award": {
+    "notice": "841705-2026",
+    "buyer": "DB Regio AG (Bukr 12)",
+    "title": "Germany – Parts of locomotives or rolling stock – Originalersatzteile_Wagenübergänge inkl. Anbauteile",
+    "eur": 25000000.0
+  },
+  "top10_award_share": 0.8383,
+  "buyers": 82,
+  "buyer_hhi": 1467.1,
+  "top_buyers": [
+    {
+      "buyer": "DB Regio AG (Bukr 12)",
+      "eur": 25000000.0,
+      "share": 0.2705,
+      "notices": 1
+    },
+    {
+      "buyer": "Hamburger Energienetze GmbH",
+      "eur": 20000000.0,
+      "share": 0.2164,
+      "notices": 1
+    },
+    {
+      "buyer": "Busservice Watzinger GmbH & Co. KG",
+      "eur": 8322000.0,
+      "share": 0.0901,
+      "notices": 1
+    },
+    {
+      "buyer": "Vestische Straßenbahnen GmbH",
+      "eur": 7664500.0,
+      "share": 0.0829,
+      "notices": 2
+    },
+    {
+      "buyer": "GfA A.d.ö.R",
+      "eur": 7600000.0,
+      "share": 0.0822,
+      "notices": 1
+    },
+    {
+      "buyer": "RhönEnergie Bus GmbH",
+      "eur": 4206000.0,
+      "share": 0.0455,
+      "notices": 2
+    },
+    {
+      "buyer": "VGF Verkehrsgesellschaft Region Fulda mbH",
+      "eur": 2850000.0,
+      "share": 0.0308,
+      "notices": 1
+    },
+    {
+      "buyer": "Landkreis Goslar",
+      "eur": 2762856.07,
+      "share": 0.0299,
+      "notices": 3
+    }
+  ],
+  "top_winners": [
+    {
+      "winner": "Hübner GmbH & Co. KG",
+      "eur": 25000000.0
+    },
+    {
+      "winner": "Daimler Buses GmbH",
+      "eur": 20192500.0
+    },
+    {
+      "winner": "GP JOULE Connect GmbH",
+      "eur": 20000000.0
+    },
+    {
+      "winner": "Cubos Service GmbH",
+      "eur": 20000000.0
+    },
+    {
+      "winner": "VESTEL Holland B.V. Germany Branch Office",
+      "eur": 20000000.0
+    },
+    {
+      "winner": "Temes Engineering GmbH",
+      "eur": 20000000.0
+    },
+    {
+      "winner": "Siemens AG",
+      "eur": 20000000.0
+    },
+    {
+      "winner": "Tritium NexGen Solutions B.V.",
+      "eur": 20000000.0
+    }
+  ],
+  "by_cpv_division": [
+    {
+      "division": "31",
+      "label": "Electrical machinery and equipment",
+      "notices": 12,
+      "valued": 5,
+      "eur": 3283127.28
+    },
+    {
+      "division": "34",
+      "label": "Transport equipment",
+      "notices": 71,
+      "valued": 33,
+      "eur": 78893576.27
+    },
+    {
+      "division": "42",
+      "label": "Industrial machinery",
+      "notices": 17,
+      "valued": 13,
+      "eur": 10235856.26
+    }
+  ],
+  "notices_per_day": {
+    "2026-12-01": 10,
+    "2026-12-02": 36,
+    "2026-12-03": 31,
+    "2026-12-04": 23
+  }
+}

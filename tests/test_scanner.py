@@ -109,7 +109,7 @@ def test_two_column_page_is_read_column_by_column() -> None:
 
 
 # Real publisher PDFs, when present (python scripts/fetch_oem_presets.py). The expected values
-# match the FLUX benchmark run (flux-port BENCHMARKS.md); CI skips these without the files.
+# match the FLUX benchmark run (benchmarks/BENCHMARKS.md); CI skips these without the files.
 EXPECTED = {
     "bosch_germany_en.pdf": {"payment_days": 30, "warranty": 36, "incoterm_default": "FCA"},
     "siemens_gpc_en.pdf": {"payment_days": 60, "warranty": 36, "incoterm_default": "DDP"},

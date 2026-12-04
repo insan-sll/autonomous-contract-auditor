@@ -2,8 +2,8 @@
 
 Finds payment terms, warranty period, default Incoterm and spare-parts obligations in
 purchasing terms with fixed rules, and keeps the page and numbered section for every hit.
-The same rules run in the FLUX portfolio benchmarks (github.com/insan-sll/flux-port,
-scripts/parse_oem_aeb.py). They match the wording of published OEM purchasing terms and
+The same rules run in the FLUX portfolio benchmarks (benchmarks/scripts/parse_oem_aeb.py
+in this repo). They match the wording of published OEM purchasing terms and
 miss wording they have not seen: a field the rules do not find is reported as not stated.
 """
 

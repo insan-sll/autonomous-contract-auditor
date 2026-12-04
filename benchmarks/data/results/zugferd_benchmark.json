@@ -1,0 +1,2309 @@
+{
+  "zugferd": {
+    "method_note": "Label rules were written while looking at these 30 files, so this is not a held-out test. The first rule set scored 89.3% field accuracy (134/150); label gaps found in that run were fixed. Remaining misses are kept, not tuned away.",
+    "initial_rule_set": {
+      "field_matches": 134,
+      "fields": 150,
+      "field_accuracy": 0.8933
+    },
+    "documents": 30,
+    "field_accuracy": {
+      "invoice_id": 0.9667,
+      "currency": 1.0,
+      "tax_basis_total": 1.0,
+      "tax_total": 0.9667,
+      "grand_total": 1.0
+    },
+    "field_matches": {
+      "invoice_id": 29,
+      "currency": 30,
+      "tax_basis_total": 30,
+      "tax_total": 29,
+      "grand_total": 30
+    },
+    "overall_field_accuracy": 0.9867,
+    "documents_all_fields_correct": 28,
+    "xml_invariant_pass": 30,
+    "visual_invariant_pass": 29,
+    "latency_ms_visual": {
+      "median": 37.0,
+      "p95": 47.2,
+      "max": 75.0
+    },
+    "by_language": {
+      "de/en": {
+        "documents": 23,
+        "overall_field_accuracy": 0.9826
+      },
+      "fr": {
+        "documents": 7,
+        "overall_field_accuracy": 1.0
+      }
+    },
+    "known_misses": [
+      {
+        "file": "Mustangproject__MustangGnuaccountingBeispielRE-20201121_508_withBOM.pdf",
+        "field": "invoice_id",
+        "truth": "RE-20201121/508",
+        "visual": "RE-20190610/507"
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_Rechnungskorrektur.pdf",
+        "field": "tax_total",
+        "truth": "-1.12",
+        "visual": "1.12"
+      }
+    ],
+    "details": [
+      {
+        "file": "FNFE-factur-x-examples__Avoir_FR_type381_BASIC.pdf",
+        "xml_attachment": "factur-x.xml",
+        "type_code": "381",
+        "pages": 1,
+        "language": "fr",
+        "fields": {
+          "invoice_id": {
+            "truth": "AV-2017-0005",
+            "visual": "AV-2017-0005",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "218.48",
+            "visual": "-218.48",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "14.99",
+            "visual": "-14.99",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "233.47",
+            "visual": "-233.47",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.8,
+          "visual": 36.7
+        }
+      },
+      {
+        "file": "FNFE-factur-x-examples__Facture_DOM_BASICWL.pdf",
+        "xml_attachment": "factur-x.xml",
+        "type_code": "380",
+        "pages": 1,
+        "language": "fr",
+        "fields": {
+          "invoice_id": {
+            "truth": "FA-2017-0009",
+            "visual": "FA-2017-0009",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "530.75",
+            "visual": "530.75",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "0.00",
+            "visual": "0.00",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "530.75",
+            "visual": "530.75",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.3,
+          "visual": 42.3
+        }
+      },
+      {
+        "file": "FNFE-factur-x-examples__Facture_DOM_MINIMUM.pdf",
+        "xml_attachment": "factur-x.xml",
+        "type_code": "380",
+        "pages": 1,
+        "language": "fr",
+        "fields": {
+          "invoice_id": {
+            "truth": "FA-2017-0009",
+            "visual": "FA-2017-0009",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "530.75",
+            "visual": "530.75",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "0.00",
+            "visual": "0.00",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "530.75",
+            "visual": "530.75",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.1,
+          "visual": 40.5
+        }
+      },
+      {
+        "file": "FNFE-factur-x-examples__Facture_FR_BASICWL.pdf",
+        "xml_attachment": "factur-x.xml",
+        "type_code": "380",
+        "pages": 1,
+        "language": "fr",
+        "fields": {
+          "invoice_id": {
+            "truth": "FA-2017-0010",
+            "visual": "FA-2017-0010",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "624.90",
+            "visual": "624.90",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "46.25",
+            "visual": "46.25",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "671.15",
+            "visual": "671.15",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.0,
+          "visual": 40.2
+        }
+      },
+      {
+        "file": "FNFE-factur-x-examples__Facture_FR_MINIMUM.pdf",
+        "xml_attachment": "factur-x.xml",
+        "type_code": "380",
+        "pages": 1,
+        "language": "fr",
+        "fields": {
+          "invoice_id": {
+            "truth": "FA-2017-0010",
+            "visual": "FA-2017-0010",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "624.90",
+            "visual": "624.90",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "46.25",
+            "visual": "46.25",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "671.15",
+            "visual": "671.15",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 0.9,
+          "visual": 38.0
+        }
+      },
+      {
+        "file": "FNFE-factur-x-examples__Facture_UE_BASICWL.pdf",
+        "xml_attachment": "factur-x.xml",
+        "type_code": "380",
+        "pages": 1,
+        "language": "fr",
+        "fields": {
+          "invoice_id": {
+            "truth": "FA-2017-0008",
+            "visual": "FA-2017-0008",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "2076.76",
+            "visual": "2076.76",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "0.00",
+            "visual": "0.00",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "2076.76",
+            "visual": "2076.76",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.0,
+          "visual": 41.4
+        }
+      },
+      {
+        "file": "FNFE-factur-x-examples__Facture_UE_MINIMUM.pdf",
+        "xml_attachment": "factur-x.xml",
+        "type_code": "380",
+        "pages": 1,
+        "language": "fr",
+        "fields": {
+          "invoice_id": {
+            "truth": "FA-2017-0008",
+            "visual": "FA-2017-0008",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "2076.76",
+            "visual": "2076.76",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "0.00",
+            "visual": "0.00",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "2076.76",
+            "visual": "2076.76",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 130.9,
+          "visual": 41.0
+        }
+      },
+      {
+        "file": "Mustangproject__MustangGnuaccountingBeispielRE-20190610_507.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "380",
+        "pages": 1,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "RE-20190610/507",
+            "visual": "RE-20190610/507",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "496.00",
+            "visual": "496.00",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "75.04",
+            "visual": "75.04",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "571.04",
+            "visual": "571.04",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 36.0,
+          "visual": 33.0
+        }
+      },
+      {
+        "file": "Mustangproject__MustangGnuaccountingBeispielRE-20201121_508.pdf",
+        "xml_attachment": "factur-x.xml",
+        "type_code": "380",
+        "pages": 1,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "RE-20201121/508",
+            "visual": "RE-20201121/508",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "496.00",
+            "visual": "496.00",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "75.04",
+            "visual": "75.04",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "571.04",
+            "visual": "571.04",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.7,
+          "visual": 26.4
+        }
+      },
+      {
+        "file": "Mustangproject__MustangGnuaccountingBeispielRE-20201121_508_withBOM.pdf",
+        "xml_attachment": "factur-x.xml",
+        "type_code": "380",
+        "pages": 1,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "RE-20201121/508",
+            "visual": "RE-20190610/507",
+            "match": false
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "496.00",
+            "visual": "496.00",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "75.04",
+            "visual": "75.04",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "571.04",
+            "visual": "571.04",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 2.4,
+          "visual": 23.6
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_1_Teilrechnung.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "380",
+        "pages": 3,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "471102",
+            "visual": "471102",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "177.49",
+            "visual": "177.49",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "20.16",
+            "visual": "20.16",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "197.65",
+            "visual": "197.65",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 3.0,
+          "visual": 37.4
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_2_Teilrechnung.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "380",
+        "pages": 2,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "471113",
+            "visual": "471113",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "22.00",
+            "visual": "22.00",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "1.54",
+            "visual": "1.54",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "23.54",
+            "visual": "23.54",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.1,
+          "visual": 23.9
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_AbweichenderZahlungsempf.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "380",
+        "pages": 2,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "471102",
+            "visual": "471102",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "473.00",
+            "visual": "473.00",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "56.87",
+            "visual": "56.87",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "529.87",
+            "visual": "529.87",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.4,
+          "visual": 27.2
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_Betriebskostenabrechnung.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "380",
+        "pages": 2,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "471102",
+            "visual": "471102",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "15387.08",
+            "visual": "15387.08",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "2923.55",
+            "visual": "2923.55",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "18310.63",
+            "visual": "18310.63",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.6,
+          "visual": 23.7
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_Einfach.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "380",
+        "pages": 2,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "471102",
+            "visual": "471102",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "473.00",
+            "visual": "473.00",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "56.87",
+            "visual": "56.87",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "529.87",
+            "visual": "529.87",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.4,
+          "visual": 27.0
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_Elektron.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "204",
+        "pages": 2,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "181301674",
+            "visual": "181301674",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "252.1",
+            "visual": "252.10",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "47.9",
+            "visual": "47.90",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "300",
+            "visual": "300.00",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 164.8,
+          "visual": 27.9
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_ElektronischeAdresse.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "387",
+        "pages": 3,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "9314110911/00/M/00/N",
+            "visual": "9314110911/00/M/00/N",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "286.52",
+            "visual": "286.52",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "54.44",
+            "visual": "54.44",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "340.96",
+            "visual": "340.96",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 2.0,
+          "visual": 39.4
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_Gutschrift.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "389",
+        "pages": 2,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "471102",
+            "visual": "471102",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "473.00",
+            "visual": "473.00",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "56.87",
+            "visual": "56.87",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "529.87",
+            "visual": "529.87",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.8,
+          "visual": 24.4
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_Haftpflichtversicherung_Versicherungssteuer.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "575",
+        "pages": 2,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "01.234.567.8-2018-1",
+            "visual": "01.234.567.8-2018-1",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "59.50",
+            "visual": "59.50",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "0.00",
+            "visual": "0.00",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "59.50",
+            "visual": "59.50",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.4,
+          "visual": 75.0
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_Innergemeinschaftliche_Lieferungen.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "389",
+        "pages": 2,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "47110818",
+            "visual": "47110818",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "2000.00",
+            "visual": "2000.00",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "0.00",
+            "visual": "0.00",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "2000.00",
+            "visual": "2000.00",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.4,
+          "visual": 29.0
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_Kraftfahrversicherung_Bruttopreise.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "575",
+        "pages": 2,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "00.123.456.7-2018-1",
+            "visual": "00.123.456.7-2018-1",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "220.00",
+            "visual": "220.00",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "0.00",
+            "visual": "0.00",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "220.00",
+            "visual": "220.00",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.3,
+          "visual": 47.2
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_Miete.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "387",
+        "pages": 3,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "9314110911/00/M/00/N",
+            "visual": "9314110911/00/M/00/N",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "286.52",
+            "visual": "286.52",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "54.44",
+            "visual": "54.44",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "340.96",
+            "visual": "340.96",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.7,
+          "visual": 55.9
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_OEPNV.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "380",
+        "pages": 2,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "E2018092011804",
+            "visual": "E2018092011804",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "8.41",
+            "visual": "8.41",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "0.59",
+            "visual": "0.59",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "9.00",
+            "visual": "9.00",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.6,
+          "visual": 32.1
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_Physiotherapeut.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "380",
+        "pages": 2,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "R18-31",
+            "visual": "R18-31",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "380.00",
+            "visual": "380.00",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "0",
+            "visual": "0.00",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "380.00",
+            "visual": "380.00",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.9,
+          "visual": 36.9
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_Rabatte.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "380",
+        "pages": 3,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "471102",
+            "visual": "471102",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "193.77",
+            "visual": "193.77",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "21.30",
+            "visual": "21.30",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "215.07",
+            "visual": "215.07",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 2.1,
+          "visual": 37.2
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_RechnungsUebertragung.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "380",
+        "pages": 3,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "9314110911/00/M/00/N",
+            "visual": "9314110911/00/M/00/N",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "286.52",
+            "visual": "286.52",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "54.44",
+            "visual": "54.44",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "340.96",
+            "visual": "340.96",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.4,
+          "visual": 41.9
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_Rechnungskorrektur.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "384",
+        "pages": 3,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "RK21012345",
+            "visual": "RK21012345",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "-7.67",
+            "visual": "-7.67",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "-1.12",
+            "visual": "1.12",
+            "match": false
+          },
+          "grand_total": {
+            "truth": "-8.79",
+            "visual": "-8.79",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": false,
+        "ms": {
+          "xml": 1.4,
+          "visual": 35.8
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_Reisekostenabrechnung.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "380",
+        "pages": 2,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "280081",
+            "visual": "280081",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "214.09",
+            "visual": "214.09",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "16.39",
+            "visual": "16.39",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "230.48",
+            "visual": "230.48",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 87.7,
+          "visual": 31.0
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_SEPA_Prenotification.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "380",
+        "pages": 2,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "471102",
+            "visual": "471102",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "473.00",
+            "visual": "473.00",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "56.87",
+            "visual": "56.87",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "529.87",
+            "visual": "529.87",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 1.7,
+          "visual": 37.8
+        }
+      },
+      {
+        "file": "intarsys__zugferd_2p0_EN16931_Sachversicherung_berechneter_Steuersatz.pdf",
+        "xml_attachment": "zugferd-invoice.xml",
+        "type_code": "575",
+        "pages": 2,
+        "language": "de/en",
+        "fields": {
+          "invoice_id": {
+            "truth": "00.123.456.7-2018-1",
+            "visual": "00.123.456.7-2018-1",
+            "match": true
+          },
+          "currency": {
+            "truth": "EUR",
+            "visual": "EUR",
+            "match": true
+          },
+          "tax_basis_total": {
+            "truth": "1163.40",
+            "visual": "1163.40",
+            "match": true
+          },
+          "tax_total": {
+            "truth": "0.00",
+            "visual": "0.00",
+            "match": true
+          },
+          "grand_total": {
+            "truth": "1163.40",
+            "visual": "1163.40",
+            "match": true
+          }
+        },
+        "xml_invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "visual_invariant_ok": true,
+        "ms": {
+          "xml": 299.2,
+          "visual": 38.5
+        }
+      }
+    ]
+  },
+  "xrechnung": {
+    "documents": 66,
+    "by_syntax": {
+      "UBL": 33,
+      "CII": 33
+    },
+    "invariant_checks": 198,
+    "invariant_checks_passed": 198,
+    "documents_all_invariants_ok": 66,
+    "failures": [],
+    "median_ms": 0.47,
+    "details": [
+      {
+        "file": "01.01a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "123456XX",
+        "currency": "EUR",
+        "grand_total": "336.9",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.91
+      },
+      {
+        "file": "01.01a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "123456XX",
+        "currency": "EUR",
+        "grand_total": "336.9",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.64
+      },
+      {
+        "file": "01.02a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "123456",
+        "currency": "EUR",
+        "grand_total": "12.6",
+        "lines": 1,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.33
+      },
+      {
+        "file": "01.02a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "123456",
+        "currency": "EUR",
+        "grand_total": "12.6",
+        "lines": 1,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.36
+      },
+      {
+        "file": "01.03a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "RR123456",
+        "currency": "EUR",
+        "grand_total": "182.2",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.3
+      },
+      {
+        "file": "01.03a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "RR123456",
+        "currency": "EUR",
+        "grand_total": "182.2",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.4
+      },
+      {
+        "file": "01.04a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "1234/78/901",
+        "currency": "EUR",
+        "grand_total": "120",
+        "lines": 1,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.36
+      },
+      {
+        "file": "01.04a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "1234/78/901",
+        "currency": "EUR",
+        "grand_total": "120",
+        "lines": 1,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.39
+      },
+      {
+        "file": "01.05a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "PRG1502112",
+        "currency": "EUR",
+        "grand_total": "10555.3",
+        "lines": 4,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.31
+      },
+      {
+        "file": "01.05a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "PRG1502112",
+        "currency": "EUR",
+        "grand_total": "10555.3",
+        "lines": 4,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.45
+      },
+      {
+        "file": "01.06a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "R123456789",
+        "currency": "EUR",
+        "grand_total": "21701.7",
+        "lines": 7,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.38
+      },
+      {
+        "file": "01.06a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "R123456789",
+        "currency": "EUR",
+        "grand_total": "21701.7",
+        "lines": 7,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.74
+      },
+      {
+        "file": "01.07a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "R1234567",
+        "currency": "EUR",
+        "grand_total": "45.22",
+        "lines": 1,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.32
+      },
+      {
+        "file": "01.07a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "R1234567",
+        "currency": "EUR",
+        "grand_total": "45.22",
+        "lines": 1,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.36
+      },
+      {
+        "file": "01.08a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "R123456789",
+        "currency": "EUR",
+        "grand_total": "2825.87",
+        "lines": 1,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.25
+      },
+      {
+        "file": "01.08a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "R123456789",
+        "currency": "EUR",
+        "grand_total": "2825.87",
+        "lines": 1,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.38
+      },
+      {
+        "file": "01.09a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "R123456",
+        "currency": "EUR",
+        "grand_total": "7197.12",
+        "lines": 1,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.27
+      },
+      {
+        "file": "01.09a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "R123456",
+        "currency": "EUR",
+        "grand_total": "7197.12",
+        "lines": 1,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.33
+      },
+      {
+        "file": "01.10a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "Rechnungsnummer",
+        "currency": "EUR",
+        "grand_total": "2594.2",
+        "lines": 1,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.32
+      },
+      {
+        "file": "01.10a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "Rechnungsnummer",
+        "currency": "EUR",
+        "grand_total": "2594.2",
+        "lines": 1,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.34
+      },
+      {
+        "file": "01.11a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "Rechnungsnummer",
+        "currency": "EUR",
+        "grand_total": "279.38",
+        "lines": 3,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.27
+      },
+      {
+        "file": "01.11a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "Rechnungsnummer",
+        "currency": "EUR",
+        "grand_total": "279.38",
+        "lines": 3,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.75
+      },
+      {
+        "file": "01.12a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "Rechnungsnummer",
+        "currency": "EUR",
+        "grand_total": "305.37",
+        "lines": 5,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.36
+      },
+      {
+        "file": "01.12a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "Rechnungsnummer",
+        "currency": "EUR",
+        "grand_total": "305.37",
+        "lines": 5,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.47
+      },
+      {
+        "file": "01.13a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "Rechnungsnummer",
+        "currency": "EUR",
+        "grand_total": "6342.7",
+        "lines": 11,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.38
+      },
+      {
+        "file": "01.13a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "Rechnungsnummer",
+        "currency": "EUR",
+        "grand_total": "6342.7",
+        "lines": 11,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.7
+      },
+      {
+        "file": "01.14a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "1234567",
+        "currency": "EUR",
+        "grand_total": "12829.69",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.35
+      },
+      {
+        "file": "01.14a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "1234567",
+        "currency": "EUR",
+        "grand_total": "12829.69",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.44
+      },
+      {
+        "file": "01.15a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "0000123456",
+        "currency": "EUR",
+        "grand_total": "10686.2",
+        "lines": 4,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.97
+      },
+      {
+        "file": "01.15a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "0000123456",
+        "currency": "EUR",
+        "grand_total": "10686.2",
+        "lines": 4,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.15
+      },
+      {
+        "file": "01.17a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "123456XX",
+        "currency": "EUR",
+        "grand_total": "336.9",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.33
+      },
+      {
+        "file": "01.17a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "123456XX",
+        "currency": "EUR",
+        "grand_total": "336.9",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.42
+      },
+      {
+        "file": "01.18a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "PRG1502112",
+        "currency": "EUR",
+        "grand_total": "10555.3",
+        "lines": 4,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.34
+      },
+      {
+        "file": "01.18a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "PRG1502112",
+        "currency": "EUR",
+        "grand_total": "10555.3",
+        "lines": 4,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.51
+      },
+      {
+        "file": "01.19a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "PRG1502112",
+        "currency": "EUR",
+        "grand_total": "10555.3",
+        "lines": 4,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.31
+      },
+      {
+        "file": "01.19a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "PRG1502112",
+        "currency": "EUR",
+        "grand_total": "10555.3",
+        "lines": 4,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.41
+      },
+      {
+        "file": "01.20a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "1234567890",
+        "currency": "EUR",
+        "grand_total": "357.00",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.35
+      },
+      {
+        "file": "01.20a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "1234567890",
+        "currency": "EUR",
+        "grand_total": "357.00",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.52
+      },
+      {
+        "file": "01.21a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "18383",
+        "currency": "EUR",
+        "grand_total": "233.00",
+        "lines": 1,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.33
+      },
+      {
+        "file": "01.21a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "18383",
+        "currency": "EUR",
+        "grand_total": "233.00",
+        "lines": 1,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.48
+      },
+      {
+        "file": "02.01a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "1234567",
+        "currency": "EUR",
+        "grand_total": "12829.69",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.12
+      },
+      {
+        "file": "02.01a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "1234567",
+        "currency": "EUR",
+        "grand_total": "12829.69",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.41
+      },
+      {
+        "file": "02.02a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "1234567",
+        "currency": "EUR",
+        "grand_total": "10781.25",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 48.34
+      },
+      {
+        "file": "02.02a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "1234567",
+        "currency": "EUR",
+        "grand_total": "10781.25",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.63
+      },
+      {
+        "file": "02.03a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "1234567",
+        "currency": "EUR",
+        "grand_total": "12829.69",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.29
+      },
+      {
+        "file": "02.03a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "1234567",
+        "currency": "EUR",
+        "grand_total": "12829.69",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.27
+      },
+      {
+        "file": "02.04a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "1234567",
+        "currency": "EUR",
+        "grand_total": "0",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.13
+      },
+      {
+        "file": "02.04a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "1234567",
+        "currency": "EUR",
+        "grand_total": "0",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.24
+      },
+      {
+        "file": "02.05a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "1234567",
+        "currency": "EUR",
+        "grand_total": "2576.41",
+        "lines": 23,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.25
+      },
+      {
+        "file": "02.05a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "1234567",
+        "currency": "EUR",
+        "grand_total": "2576.41",
+        "lines": 23,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.75
+      },
+      {
+        "file": "02.06a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "1234567",
+        "currency": "EUR",
+        "grand_total": "13.03",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.01
+      },
+      {
+        "file": "02.06a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "1234567",
+        "currency": "EUR",
+        "grand_total": "13.03",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.01
+      },
+      {
+        "file": "03.01a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "123456789",
+        "currency": "EUR",
+        "grand_total": "804.86",
+        "lines": 14,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.05
+      },
+      {
+        "file": "03.01a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "123456789",
+        "currency": "EUR",
+        "grand_total": "804.86",
+        "lines": 14,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.57
+      },
+      {
+        "file": "03.02a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "0000123456",
+        "currency": "EUR",
+        "grand_total": "10686.2",
+        "lines": 4,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.02
+      },
+      {
+        "file": "03.02a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "0000123456",
+        "currency": "EUR",
+        "grand_total": "10686.2",
+        "lines": 4,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.14
+      },
+      {
+        "file": "03.03a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "0000123456",
+        "currency": "EUR",
+        "grand_total": "10686.2",
+        "lines": 4,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.42
+      },
+      {
+        "file": "03.03a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "0000123456",
+        "currency": "EUR",
+        "grand_total": "10686.2",
+        "lines": 4,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.51
+      },
+      {
+        "file": "03.04a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "123456789",
+        "currency": "EUR",
+        "grand_total": "41836.62",
+        "lines": 9,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.19
+      },
+      {
+        "file": "03.04a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "123456789",
+        "currency": "EUR",
+        "grand_total": "41836.62",
+        "lines": 9,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.2
+      },
+      {
+        "file": "03.05a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "123456789",
+        "currency": "EUR",
+        "grand_total": "53171.59",
+        "lines": 3,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.86
+      },
+      {
+        "file": "03.05a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "123456789",
+        "currency": "EUR",
+        "grand_total": "53171.59",
+        "lines": 3,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.2
+      },
+      {
+        "file": "03.06a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "112233",
+        "currency": "EUR",
+        "grand_total": "1804.00",
+        "lines": 4,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.36
+      },
+      {
+        "file": "03.06a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "112233",
+        "currency": "EUR",
+        "grand_total": "1804.00",
+        "lines": 4,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 0.47
+      },
+      {
+        "file": "03.07a-INVOICE_ubl.xml",
+        "syntax": "UBL",
+        "invoice_id": "1234567",
+        "currency": "EUR",
+        "grand_total": "12829687.50",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 1.5
+      },
+      {
+        "file": "03.07a-INVOICE_uncefact.xml",
+        "syntax": "CII",
+        "invoice_id": "1234567",
+        "currency": "EUR",
+        "grand_total": "12829687.50",
+        "lines": 2,
+        "invariants": {
+          "grand_total": true,
+          "basis": true,
+          "lines": true
+        },
+        "ms": 2.01
+      }
+    ]
+  }
+}

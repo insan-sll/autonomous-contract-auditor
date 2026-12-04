@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
-from typing import Protocol
+import os
+import time
+from collections.abc import Callable
+from typing import Any, Protocol
 
 import pymupdf
 from pydantic import ValidationError
@@ -19,6 +22,40 @@ EXTRACTION_PROMPT = (
 # JSON-schema responses (response_mime_type + response_schema) are only available on the
 # v1beta endpoint. Set it explicitly so a change in the SDK's default cannot break extraction.
 GEMINI_API_VERSION = "v1beta"
+
+# Gemini answers 429/5xx when it is overloaded ("503 UNAVAILABLE: high demand"). Those are
+# retried after a pause, then sent once more to a lighter fallback model. Other errors are not.
+TRANSIENT_CODES = {429, 500, 502, 503, 504}
+RETRY_DELAYS_SECONDS = (3.0, 8.0)
+DEFAULT_FALLBACK_MODEL = "gemini-2.5-flash-lite"
+
+
+def generate_with_retries(
+    generate: Callable[[str], str | None],
+    model: str,
+    fallback: str | None,
+    sleep: Callable[[float], None] = time.sleep,
+) -> tuple[str | None, str]:
+    """Call generate(model), retrying overload errors; returns (text, model that answered)."""
+    attempts: list[tuple[str, float | None]] = [(model, d) for d in (*RETRY_DELAYS_SECONDS, None)]
+    if fallback and fallback != model:
+        attempts.append((fallback, None))
+    for i, (name, delay) in enumerate(attempts):
+        try:
+            return generate(name), name
+        except Exception as exc:
+            code = getattr(exc, "code", None)
+            if code not in TRANSIENT_CODES:
+                raise ExtractionError(f"Model request failed: {exc}") from exc
+            if i == len(attempts) - 1:
+                status = getattr(exc, "status", "") or ""
+                raise ExtractionError(
+                    f"Gemini is overloaded right now ({code} {status}) and did not answer after "
+                    f"{len(attempts)} tries. Wait a minute and try again."
+                ) from exc
+            if delay:
+                sleep(delay)
+    raise AssertionError("unreachable")
 
 
 class DocumentError(ValueError):
@@ -122,7 +159,13 @@ def read_pdf_pages(pdf_bytes: bytes) -> list[str]:
 class GeminiContractExtractor:
     """Calls Gemini with the Pydantic schema as a strict response schema."""
 
-    def __init__(self, api_key: str, model: str) -> None:
+    def __init__(
+        self,
+        api_key: str,
+        model: str,
+        fallback_model: str | None = None,
+        sleep: Callable[[float], None] = time.sleep,
+    ) -> None:
         from google import genai
         from google.genai import types
 
@@ -131,26 +174,36 @@ class GeminiContractExtractor:
             http_options=types.HttpOptions(api_version=GEMINI_API_VERSION),
         )
         self._model = model
+        # Used only when the main model is overloaded; GEMINI_FALLBACK_MODEL="" disables it.
+        self._fallback = fallback_model or (
+            os.environ.get("GEMINI_FALLBACK_MODEL", DEFAULT_FALLBACK_MODEL) or None
+        )
+        self._sleep = sleep
+        self.last_model: str | None = None  # the model that produced the last extraction
 
-    def extract(self, contract_text: str) -> ContractExtraction:
+    def _generate(self, model: str, contents: Any) -> str | None:
         from google.genai import types
 
-        try:
-            response = self._client.models.generate_content(
-                model=self._model,
-                contents=EXTRACTION_PROMPT.format(contract_text=contract_text),
-                config=types.GenerateContentConfig(
-                    response_mime_type="application/json",
-                    response_schema=ContractExtraction,
-                    temperature=0.0,
-                ),
-            )
-        except Exception as exc:
-            raise ExtractionError(f"Model request failed: {exc}") from exc
+        response = self._client.models.generate_content(
+            model=model,
+            contents=contents,
+            config=types.GenerateContentConfig(
+                response_mime_type="application/json",
+                response_schema=ContractExtraction,
+                temperature=0.0,
+            ),
+        )
+        text: str | None = response.text
+        return text
 
-        if not response.text:
+    def extract(self, contract_text: str) -> ContractExtraction:
+        contents = EXTRACTION_PROMPT.format(contract_text=contract_text)
+        text, self.last_model = generate_with_retries(
+            lambda m: self._generate(m, contents), self._model, self._fallback, self._sleep
+        )
+        if not text:
             raise ExtractionError("Model returned an empty response.")
         try:
-            return ContractExtraction.model_validate_json(response.text)
+            return ContractExtraction.model_validate_json(text)
         except ValidationError as exc:
             raise ExtractionError("Model output did not match the contract schema.") from exc

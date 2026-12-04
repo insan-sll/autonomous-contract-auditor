@@ -211,11 +211,14 @@ if st.button("Run audit", type="primary", key="run_audit"):
     with st.spinner("Reading the contract..."):
         try:
             text = read_pdf_text(pdf_bytes)
-            st.session_state["extraction"] = get_extractor(api_key, model).extract(text)
+            extractor = get_extractor(api_key, model)
+            st.session_state["extraction"] = extractor.extract(text)
+            st.session_state["extracted_with"] = getattr(extractor, "last_model", None)
         except DocumentError as exc:
             st.error(str(exc))
-        except ExtractionError:
-            st.error("The model could not extract this contract. Check the API key and try again.")
+        except ExtractionError as exc:
+            reason = str(exc) if "overloaded" in str(exc) else "Check the API key and try again."
+            st.error(f"The model could not extract this contract. {reason}")
 
 extraction: ContractExtraction | None = st.session_state.get("extraction")
 if extraction is None:
@@ -234,6 +237,9 @@ for warning in report.warnings:
     st.warning(f"Needs review: {warning}")
 
 st.subheader("Extracted terms")
+used = st.session_state.get("extracted_with")
+if used:
+    st.caption(f"Extracted with {used}.")
 c1, c2, c3, c4 = st.columns(4)
 c1.metric("Vendor", extraction.vendor_name)
 c2.metric("Payment terms", f"{extraction.payment_terms_days} days")

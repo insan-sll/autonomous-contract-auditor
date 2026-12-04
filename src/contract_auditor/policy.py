@@ -8,7 +8,15 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from contract_auditor.schemas import ComplianceReport, ContractExtraction, PolicyLimits, Violation
+from contract_auditor.schemas import (
+    ClauseCheck,
+    ClausePolicyLimits,
+    ClauseScan,
+    ComplianceReport,
+    ContractExtraction,
+    PolicyLimits,
+    Violation,
+)
 
 
 @dataclass(frozen=True)
@@ -87,3 +95,91 @@ def audit(extraction: ContractExtraction, policy: CompliancePolicy) -> Complianc
         warnings=find_data_quality_warnings(extraction, policy),
         policy=policy.limits(),
     )
+
+
+# ---- Checks for the rule-based clause scan -----------------------------------------------
+
+
+@dataclass(frozen=True)
+class ClausePolicy:
+    """Example supplier-side policy for published purchasing terms."""
+
+    max_payment_days: int = 30
+    max_warranty_months: int = 24
+    accepted_incoterms: tuple[str, ...] = ("EXW", "FCA")
+
+    def limits(self) -> ClausePolicyLimits:
+        return ClausePolicyLimits(
+            max_payment_days=self.max_payment_days,
+            max_warranty_months=self.max_warranty_months,
+            accepted_incoterms=list(self.accepted_incoterms),
+        )
+
+
+def check_clauses(scan: ClauseScan, policy: ClausePolicy) -> list[ClauseCheck]:
+    """One check per field. A field the document leaves to another contract is "review",
+    not a deviation; a field the rules did not find is "not_stated"."""
+    checks: list[ClauseCheck] = []
+
+    pay = scan.payment_days
+    if pay is None:
+        checks.append(
+            ClauseCheck(field="payment_days", status="not_stated", detail="No payment term found")
+        )
+    elif pay.value is None:
+        checks.append(
+            ClauseCheck(
+                field="payment_days", status="review", detail=f"Payment period: {pay.basis}"
+            )
+        )
+    elif pay.value > policy.max_payment_days:
+        checks.append(
+            ClauseCheck(
+                field="payment_days",
+                status="deviation",
+                detail=f"Net {pay.value} vs policy Net {policy.max_payment_days}",
+            )
+        )
+    else:
+        checks.append(ClauseCheck(field="payment_days", status="ok", detail=f"Net {pay.value}"))
+
+    war = scan.warranty
+    if war is None:
+        checks.append(
+            ClauseCheck(field="warranty", status="not_stated", detail="No warranty period found")
+        )
+    elif war.value is None:
+        checks.append(
+            ClauseCheck(field="warranty", status="review", detail=f"Warranty: {war.basis}")
+        )
+    elif war.value > policy.max_warranty_months:
+        cap = "up to " if war.basis.startswith("upper limit") else ""
+        checks.append(
+            ClauseCheck(
+                field="warranty",
+                status="deviation",
+                detail=f"{cap}{war.value} months vs policy {policy.max_warranty_months}",
+            )
+        )
+    else:
+        checks.append(ClauseCheck(field="warranty", status="ok", detail=f"{war.value} months"))
+
+    inc = scan.incoterm_default
+    if inc is None or inc.code is None:
+        checks.append(
+            ClauseCheck(
+                field="incoterm_default", status="not_stated", detail="No default Incoterm found"
+            )
+        )
+    elif inc.code not in policy.accepted_incoterms:
+        checks.append(
+            ClauseCheck(
+                field="incoterm_default",
+                status="deviation",
+                detail=f"{inc.code} vs accepted {', '.join(policy.accepted_incoterms)}",
+            )
+        )
+    else:
+        checks.append(ClauseCheck(field="incoterm_default", status="ok", detail=inc.code))
+
+    return checks

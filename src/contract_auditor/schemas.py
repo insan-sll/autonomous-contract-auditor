@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from typing import Literal
+
 from pydantic import BaseModel, Field
 
 
@@ -58,3 +60,50 @@ class ComplianceReport(BaseModel):
         description="Data-quality findings that do not fail compliance but need human review"
     )
     policy: PolicyLimits
+
+
+# ---- Rule-based clause scan (no model) -------------------------------------------------
+
+
+class ClauseCitation(BaseModel):
+    page: int = Field(description="1-based PDF page")
+    section: str = Field(description="Numbered section heading the clause sits under")
+    quote: str = Field(description="Short excerpt around the matched words")
+
+
+class Finding(BaseModel):
+    value: int | None = Field(default=None, description="Number found, in `unit`")
+    unit: str | None = None
+    percent: float | None = None
+    code: str | None = Field(default=None, description="Incoterm code, such as FCA")
+    basis: str = Field(default="stated", description="How the value is set in the document")
+    citation: ClauseCitation
+
+
+class ClauseScan(BaseModel):
+    pages: int
+    payment_days: Finding | None = None
+    early_payment_discount: Finding | None = None
+    warranty: Finding | None = None
+    incoterm_default: Finding | None = None
+    spare_parts_years: Finding | None = None
+
+
+class ClauseCheck(BaseModel):
+    field: str
+    status: Literal["ok", "deviation", "review", "not_stated"]
+    detail: str
+
+
+class ClausePolicyLimits(BaseModel):
+    max_payment_days: int
+    max_warranty_months: int
+    accepted_incoterms: list[str]
+
+
+class ClauseScanReport(BaseModel):
+    source: str
+    scan: ClauseScan
+    checks: list[ClauseCheck]
+    policy: ClausePolicyLimits
+    runtime_ms: float

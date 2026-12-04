@@ -1,0 +1,65 @@
+{
+  "_note": "Publicly published OEM purchasing terms, used for technical demonstration only. The PDFs are not stored in this repo: the app downloads them from the publisher on first use and checks the SHA-256 below. bmwgroup.com blocks scripted downloads, so BMW needs a copy saved by hand in this folder (see README).",
+  "presets": [
+    {
+      "id": "bosch-germany",
+      "title": "Bosch: Terms and Conditions of Purchase (Germany, English)",
+      "issuer": "Robert Bosch GmbH",
+      "jurisdiction": "Germany",
+      "language": "en",
+      "url": "https://assets.bosch.com/media/global/bosch_group/purchasing_and_logistics/information_for_business_partners/downloads/purchasing_docs/terms_and_conditions/europe_middle_east/germany_en.pdf",
+      "filename": "bosch_germany_en.pdf",
+      "pages": 5,
+      "fetch": "download",
+      "sha256": "4be2c3068e6511e7284ad90ba1d74d1d1153738213cdc5921e754020cee3d5a7"
+    },
+    {
+      "id": "siemens-gpc",
+      "title": "Siemens: General Conditions of Purchase, status 2025-10-01",
+      "issuer": "Siemens, S.A.",
+      "jurisdiction": "Spain",
+      "language": "en",
+      "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:f86ac493-5f20-4a2b-b644-286ad4e9d91c/20260122-Siemens-Cond-of-Purchase-EN-20251001.pdf",
+      "filename": "siemens_gpc_en.pdf",
+      "pages": 5,
+      "fetch": "download",
+      "sha256": "20725d71869772aa30d0ed9de304eb379480a7210fc58ee82afa0089e25afc90"
+    },
+    {
+      "id": "mercedes-aeb",
+      "title": "Mercedes-Benz: Allgemeine Einkaufsbedingungen, Stand 10/26",
+      "issuer": "Mercedes-Benz AG",
+      "jurisdiction": "Germany",
+      "language": "de",
+      "url": "https://docmaster.supplier.mercedes-benz.com/DMPublic/en/doc/NP.20.10.100.2026-09.DE.pdf",
+      "filename": "mercedes_aeb_2026_de.pdf",
+      "pages": 3,
+      "fetch": "download",
+      "sha256": "52f4a26c5c1a4fed4613302429fb40967d131953c1f6fdbc187debc006a4fa02"
+    },
+    {
+      "id": "zeiss-terms",
+      "title": "ZEISS: Terms & Conditions of Purchase V2.1.1",
+      "issuer": "ZEISS (US terms)",
+      "jurisdiction": "United States",
+      "language": "en",
+      "url": "https://asset-downloads.zeiss.com/catalogs/download/cco2/6101d64a-86c8-48e3-9a06-815d67965803/CZI_purchase_terms_V2.1.1.pdf",
+      "filename": "zeiss_purchase_terms_en.pdf",
+      "pages": 6,
+      "fetch": "download",
+      "sha256": "18a56615c6847d9c93ebaa92e668e73a73254abb42ab7a4bd30446f2ca074f82"
+    },
+    {
+      "id": "bmw-ipc",
+      "title": "BMW: International Terms and Conditions for the Purchase of Production Materials (IPC), version 2022-12-01",
+      "issuer": "Bayerische Motoren Werke AG",
+      "jurisdiction": "Germany (international terms)",
+      "language": "en",
+      "url": "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/responsibility/downloads/en/2025/BMW_Group_International_Terms_and_Conditions_for_the_Purchase_of_Production_Materials_and_Automotive_Components.pdf",
+      "filename": "bmw_production_ipc_en.pdf",
+      "pages": 21,
+      "fetch": "local",
+      "sha256": "1dca9e82ec2f02b8582e2bdf0b31e7aee2606c849bc221ef96ef0366a2ed2402"
+    }
+  ]
+}

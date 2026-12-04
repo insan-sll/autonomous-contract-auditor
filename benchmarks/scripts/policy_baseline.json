@@ -1,0 +1,7 @@
+{
+  "_note": "Example supplier-side policy used to test the deviation engine. Edit to match a real policy.",
+  "max_payment_days": 30,
+  "max_warranty_months": 24,
+  "accepted_incoterms": ["EXW", "FCA"],
+  "required_standards": ["Supplier code of conduct", "Export control / sanctions", "REACH"]
+}

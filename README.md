@@ -19,7 +19,7 @@ The scanner finds four clauses in purchasing terms and cites the PDF page and nu
 - `review`: the document sets the value elsewhere, for example "the payment period agreed in the Supply Contract", or by reference to statutory law.
 - `not_stated`: the rules did not find the clause. They match the wording of the documents below and can miss wording they have not seen.
 
-The rules are the ones used in the [FLUX benchmarks](https://github.com/insan-sll/flux-port/blob/main/BENCHMARKS.md). On the presets they give the same values, pages and sections there.
+The rules are the ones used in the [FLUX benchmarks](benchmarks/BENCHMARKS.md), whose scripts and results are in [`benchmarks/`](benchmarks/). On the presets they give the same values, pages and sections there.
 
 | Preset | Issuer, jurisdiction | Pages | Payment | Warranty | Default Incoterm |
 |---|---|---|---|---|---|

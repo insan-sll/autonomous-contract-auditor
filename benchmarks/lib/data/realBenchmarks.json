@@ -1,0 +1,695 @@
+{
+  "generated_at": "2026-12-04T11:57:23+00:00",
+  "corpora_retrieved_at": "2026-12-04T09:54:10+00:00",
+  "commits": {
+    "zugferd_corpus": "02d4b5684738cb2d9faac2cec6599dc0e86c16d5",
+    "xrechnung_testsuite": "1ce1dafffd035e5ce59a7ab0d3bf44ac14af16c9"
+  },
+  "contractAuditor": {
+    "module": "Contract Auditor",
+    "baseline": {
+      "max_payment_days": 30,
+      "max_warranty_months": 24,
+      "accepted_incoterms": [
+        "EXW",
+        "FCA"
+      ],
+      "required_standards": [
+        "Supplier code of conduct",
+        "Export control / sanctions",
+        "REACH"
+      ]
+    },
+    "documents": [
+      {
+        "oem": "Siemens",
+        "issuer": "Siemens, S.A. (Spain)",
+        "doc": "General Conditions of Purchase, status 2025-10-01",
+        "lang": "en",
+        "jurisdiction": "Spain",
+        "pages": 5,
+        "source_note": null,
+        "sha256": "20725d71869772aa30d0ed9de304eb379480a7210fc58ee82afa0089e25afc90",
+        "runtime_ms": 930.3,
+        "clauses": {
+          "payment_days": {
+            "days": 60,
+            "basis": "stated",
+            "page": 2,
+            "section": "5.1 Unless otherwise agreed, payments shall be due and payable…",
+            "quote": "…ts shall be due and payable no later than 60 (sixty) days net. If payment is…"
+          },
+          "early_payment_discount": {
+            "days": 14,
+            "percent": 3.0,
+            "page": 2,
+            "section": "5.1 Unless otherwise agreed, payments shall be due and payable…",
+            "quote": "…If payment is made within 14 (fourteen) days, the Customer is entitled to a 3 % (three percent) discount provided that promp…"
+          },
+          "warranty": {
+            "months": 36,
+            "basis": "stated",
+            "page": 2,
+            "section": "7.7 The warranty period for defects of material and for…",
+            "quote": "7.7 The warranty period for defects of material and for services/works is three years from the date of ac…"
+          },
+          "incoterm_default": {
+            "code": "DDP",
+            "page": 1,
+            "section": "4.1 For deliveries involving installation, commissioning or services, the",
+            "quote": "…lient accepts them. Unless agreed otherwise, DDP (named place of destination) Incoterms ® 2020 shall apply, if (a) the seat of…"
+          },
+          "tooling_owned_by_buyer": {
+            "value": true,
+            "page": 2,
+            "section": "10.1 Material provided by the Customer remains the property of…",
+            "quote": "10.1 Material provided by the Customer remains the property of the Customer and is to be stored…"
+          }
+        },
+        "standards": {
+          "ISO 9001": {
+            "page": 2,
+            "section": "9.1 The Supplier shall maintain a quality management system (e.g.…"
+          },
+          "Supplier code of conduct": {
+            "page": 3,
+            "section": "14 Code of Conduct for Siemens Suppliers, Security in the…"
+          },
+          "Conflict minerals": {
+            "page": 3,
+            "section": "14.1 The Supplier is obliged to comply with the laws…"
+          },
+          "Export control / sanctions": {
+            "page": 4,
+            "section": "17 Export Control and Foreign Trade Data Regulations"
+          },
+          "Audit rights": {
+            "page": 3,
+            "section": "15.1 Should the deliveries of the Supplier contain products, including…"
+          },
+          "TISAX / information security": {
+            "page": 4,
+            "section": "16.1 The Supplier shall take appropriate organizational and technical"
+          }
+        },
+        "deviations": [
+          {
+            "field": "payment_days",
+            "status": "deviation",
+            "detail": "Net 60 vs baseline Net 30"
+          },
+          {
+            "field": "warranty",
+            "status": "deviation",
+            "detail": "36 months vs baseline 24"
+          },
+          {
+            "field": "incoterm_default",
+            "status": "deviation",
+            "detail": "DDP vs accepted EXW, FCA"
+          },
+          {
+            "field": "compliance_standards",
+            "status": "review",
+            "detail": "Not referenced: REACH"
+          }
+        ]
+      },
+      {
+        "oem": "Bosch",
+        "issuer": "Robert Bosch GmbH",
+        "doc": "Terms and Conditions of Purchase (Germany, English)",
+        "lang": "en",
+        "jurisdiction": "Germany",
+        "pages": 5,
+        "source_note": null,
+        "sha256": "4be2c3068e6511e7284ad90ba1d74d1d1153738213cdc5921e754020cee3d5a7",
+        "runtime_ms": 660.9,
+        "clauses": {
+          "payment_days": {
+            "days": 30,
+            "basis": "stated",
+            "page": 1,
+            "section": "7 Payment Terms",
+            "quote": "…he invoice shall be paid within 30 days after receipt of a…"
+          },
+          "warranty": {
+            "months": 36,
+            "basis": "stated",
+            "page": 2,
+            "section": "9.6 The limitation period for claims for defects shall be…",
+            "quote": "9.6 The limitation period for claims for defects shall be three years unless the Goods ha…"
+          },
+          "incoterm_default": {
+            "code": "FCA",
+            "page": 1,
+            "section": "6 Pricing and Transfer of Risk",
+            "quote": "…herwise agreed, the prices are “Free Carrier (named place)“ (FCA® Incoterms 2020) including pac…"
+          }
+        },
+        "standards": {
+          "ISO 14001": {
+            "page": 5,
+            "section": "16.4 The supplier shall comply with the applicable statutory"
+          },
+          "Supplier code of conduct": {
+            "page": 5,
+            "section": "16.4 The supplier shall comply with the applicable statutory"
+          },
+          "Export control / sanctions": {
+            "page": 4,
+            "section": "15 Export Control,Customs and Withholding Tax"
+          },
+          "TISAX / information security": {
+            "page": 1,
+            "section": "2.9 Within a reasonable period of time following our request,…"
+          }
+        },
+        "deviations": [
+          {
+            "field": "payment_days",
+            "status": "ok",
+            "detail": "Net 30"
+          },
+          {
+            "field": "warranty",
+            "status": "deviation",
+            "detail": "36 months vs baseline 24"
+          },
+          {
+            "field": "incoterm_default",
+            "status": "ok",
+            "detail": "FCA"
+          },
+          {
+            "field": "compliance_standards",
+            "status": "review",
+            "detail": "Not referenced: REACH"
+          }
+        ]
+      },
+      {
+        "oem": "BMW",
+        "issuer": "Bayerische Motoren Werke AG",
+        "doc": "International Terms and Conditions for the Purchase of Production Materials (IPC), version 2022-12-01",
+        "lang": "en",
+        "jurisdiction": "Germany (international terms)",
+        "pages": 21,
+        "source_note": "saved by hand from the URL; scripted request blocked",
+        "sha256": "1dca9e82ec2f02b8582e2bdf0b31e7aee2606c849bc221ef96ef0366a2ed2402",
+        "runtime_ms": 1537.7,
+        "clauses": {
+          "payment_days": {
+            "days": null,
+            "basis": "set in the supply contract or purchase order",
+            "page": 7,
+            "section": "7.5 Payment of Goods delivered, or services performed according to…",
+            "quote": "7.5 Payment of Goods delivered, or services performed according to contract … within the payment period agreed in the Supply Contract or in the Purchase…"
+          },
+          "warranty": {
+            "months": 60,
+            "basis": "upper limit: sooner of end-customer warranty or this anniversary",
+            "page": 11,
+            "section": "10.2 For all Goods the warranty period ends on the…",
+            "quote": "…2 For all Goods the warranty period ends on the sooner of: a) the expiratio … oods are incorporated or b) the fifth (5th) anniversary of the delivery dat…"
+          },
+          "incoterm_default": {
+            "code": "FCA",
+            "page": 6,
+            "section": "5 Transfer of Risk",
+            "quote": "…he Supply Contract. Unless otherwise agreed between Buyer and Seller, the Goods shall be deemed to be sold “FCA”, with named place…"
+          },
+          "spare_parts_years": {
+            "years": 15,
+            "page": 14,
+            "section": "14.1 Whether or not a Supply Contract remains in effect,…",
+            "quote": "…of Goods for use as spare parts for a period of fifteen (15) years following the end o…"
+          }
+        },
+        "standards": {
+          "IATF 16949": {
+            "page": 6,
+            "section": "6 Notice of Defects"
+          },
+          "VDA": {
+            "page": 2,
+            "section": "Preamble"
+          },
+          "Supplier code of conduct": {
+            "page": 18,
+            "section": "20.2 Seller shall comply with all applicable laws, standards and…"
+          },
+          "Export control / sanctions": {
+            "page": 8,
+            "section": "8 Customs, Conformity, Origin and Export Control and Supply Chain…"
+          },
+          "Audit rights": {
+            "page": 8,
+            "section": "7.5 Payment of Goods delivered, or services performed according to…"
+          },
+          "TISAX / information security": {
+            "page": 15,
+            "section": "17 Information Security"
+          }
+        },
+        "deviations": [
+          {
+            "field": "payment_days",
+            "status": "review",
+            "detail": "Payment period is set in the supply contract or purchase order"
+          },
+          {
+            "field": "warranty",
+            "status": "deviation",
+            "detail": "up to 60 months vs baseline 24"
+          },
+          {
+            "field": "incoterm_default",
+            "status": "ok",
+            "detail": "FCA"
+          },
+          {
+            "field": "compliance_standards",
+            "status": "review",
+            "detail": "Not referenced: REACH"
+          }
+        ]
+      },
+      {
+        "oem": "Mercedes-Benz",
+        "issuer": "Mercedes-Benz AG",
+        "doc": "Mercedes-Benz Special Terms (MBST) 2025",
+        "lang": "en",
+        "jurisdiction": "Germany",
+        "pages": 75,
+        "source_note": null,
+        "sha256": "5a06dcc08889991990ede4bf2b45d4af988cffa986dfdde5f7f0f7b9f7e3cc28",
+        "runtime_ms": 2106.3,
+        "clauses": {
+          "spare_parts_years": {
+            "years": 15,
+            "page": 10,
+            "section": "MBST 34/10 Purchasing · 5 Supply Period and Purchase Right",
+            "quote": "…to supply MBAG with spare parts for the product for a period of at least 15 years after the discontin…"
+          },
+          "tooling_owned_by_buyer": {
+            "value": true,
+            "page": 5,
+            "section": "MBST 31/12 Purchasing · 1 General",
+            "quote": "…entification of the tools as the property of MBAG. Regardless of owne…"
+          }
+        },
+        "standards": {
+          "IATF 16949": {
+            "page": 22,
+            "section": "MBST 14/08 Quality · 1 Selection and Application of the QM System"
+          },
+          "VDA": {
+            "page": 16,
+            "section": "MBST 13/20 Quality · 1 Introduction"
+          },
+          "Export control / sanctions": {
+            "page": 2,
+            "section": "Preamble"
+          },
+          "Audit rights": {
+            "page": 7,
+            "section": "MBST 31/12 Purchasing · 2.7 Information and Participation duties of the Partner"
+          },
+          "TISAX / information security": {
+            "page": 74,
+            "section": "MBST 36/14 Sustainability And Environmental Protection · 4.4 Further requirements for delivery items with cyber security relevance"
+          }
+        },
+        "deviations": [
+          {
+            "field": "payment_days",
+            "status": "not_stated",
+            "detail": "No payment term in this document"
+          },
+          {
+            "field": "warranty",
+            "status": "not_stated",
+            "detail": "No warranty period found"
+          },
+          {
+            "field": "incoterm_default",
+            "status": "not_stated",
+            "detail": "No default Incoterm found"
+          },
+          {
+            "field": "compliance_standards",
+            "status": "review",
+            "detail": "Not referenced: Supplier code of conduct, REACH"
+          }
+        ]
+      },
+      {
+        "oem": "Mercedes-Benz",
+        "issuer": "Mercedes-Benz AG",
+        "doc": "Allgemeine Einkaufsbedingungen, Stand 10/26",
+        "lang": "de",
+        "jurisdiction": "Germany",
+        "pages": 3,
+        "source_note": null,
+        "sha256": "52f4a26c5c1a4fed4613302429fb40967d131953c1f6fdbc187debc006a4fa02",
+        "runtime_ms": 524.7,
+        "clauses": {
+          "warranty": {
+            "months": null,
+            "basis": "statutory limitation period",
+            "page": 1,
+            "section": "11 Der Auftragnehmer leistet Gewähr dafür, dass seine Lieferungen und",
+            "quote": "…ieht. Die Dauer der Gewährleistungsfrist bestimmt sich nach der gesetzlichen NP.20.10.100.AD"
+          },
+          "tooling_owned_by_buyer": {
+            "value": true,
+            "page": 1,
+            "section": "5 Die Vertragsparteien dürfen nur mit vorheriger schriftlicher",
+            "quote": "…erben. Zeichnungen, Modelle, Schablonen, Muster und ähnliche Gegenstände, d … r von ihr bezahlt werden, bleiben Eigentum von Mercedes. Sie dürfen Dritten…"
+          }
+        },
+        "standards": {
+          "REACH": {
+            "page": 1,
+            "section": "7 Der Auftragnehmer muss für seine Lieferungen oder Leistungen die"
+          },
+          "TISAX / information security": {
+            "page": 2,
+            "section": "16 Der Auftragnehmer ist verpflichtet, alle nicht offenkundigen"
+          }
+        },
+        "deviations": [
+          {
+            "field": "payment_days",
+            "status": "not_stated",
+            "detail": "No payment term in this document"
+          },
+          {
+            "field": "warranty",
+            "status": "review",
+            "detail": "Refers to the statutory limitation period; no number stated"
+          },
+          {
+            "field": "incoterm_default",
+            "status": "not_stated",
+            "detail": "No default Incoterm found"
+          },
+          {
+            "field": "compliance_standards",
+            "status": "review",
+            "detail": "Not referenced: Supplier code of conduct, Export control / sanctions"
+          }
+        ]
+      },
+      {
+        "oem": "ZEISS",
+        "issuer": "ZEISS (US terms, references U.S. Government prime contracts)",
+        "doc": "Terms & Conditions of Purchase V2.1.1",
+        "lang": "en",
+        "jurisdiction": "United States",
+        "pages": 6,
+        "source_note": null,
+        "sha256": "18a56615c6847d9c93ebaa92e668e73a73254abb42ab7a4bd30446f2ca074f82",
+        "runtime_ms": 921.4,
+        "clauses": {
+          "payment_days": {
+            "days": 45,
+            "basis": "stated",
+            "page": 1,
+            "section": "9 PAYMENT",
+            "quote": "…y ZEISS. ZEISS will pay all valid invoices within 45 days of receipt, except…"
+          },
+          "warranty": {
+            "months": 12,
+            "basis": "stated",
+            "page": 1,
+            "section": "11 WARRANTY",
+            "quote": "…s do not meet these standards within 12 months after they start operatin…"
+          }
+        },
+        "standards": {
+          "REACH": {
+            "page": 4,
+            "section": "C. REACH"
+          },
+          "RoHS": {
+            "page": 4,
+            "section": "D. RoHS"
+          },
+          "RBA": {
+            "page": 4,
+            "section": "37 SOCIAL RESPONSIBILITY"
+          },
+          "Supplier code of conduct": {
+            "page": 3,
+            "section": "32 STANDARDS OF BUSINESS ETHICS & CONDUCT"
+          },
+          "Conflict minerals": {
+            "page": 4,
+            "section": "F. Conflict Minerals"
+          },
+          "Supply Chain Act (LkSG)": {
+            "page": 4,
+            "section": "A. Compliance"
+          },
+          "Export control / sanctions": {
+            "page": 3,
+            "section": "31 EXPORT CONTROL COMPLIANCE FOR FOREIGN PERSONS"
+          },
+          "Audit rights": {
+            "page": 5,
+            "section": "38 ADDITIONAL TERMS FOR ORDERS UNDER GOVERNMENT CONTRACTS OR SUBCONTRACTS"
+          }
+        },
+        "deviations": [
+          {
+            "field": "payment_days",
+            "status": "deviation",
+            "detail": "Net 45 vs baseline Net 30"
+          },
+          {
+            "field": "warranty",
+            "status": "ok",
+            "detail": "12 months"
+          },
+          {
+            "field": "incoterm_default",
+            "status": "not_stated",
+            "detail": "No default Incoterm found"
+          },
+          {
+            "field": "compliance_standards",
+            "status": "ok",
+            "detail": "All required references present"
+          }
+        ]
+      }
+    ],
+    "not_downloaded": [],
+    "pages_parsed": 115,
+    "total_runtime_ms": 6681.3
+  },
+  "invoicePipeline": {
+    "module": "Invoice Pipeline",
+    "zugferd": {
+      "documents": 30,
+      "field_accuracy": {
+        "invoice_id": 0.9667,
+        "currency": 1.0,
+        "tax_basis_total": 1.0,
+        "tax_total": 0.9667,
+        "grand_total": 1.0
+      },
+      "field_matches": {
+        "invoice_id": 29,
+        "currency": 30,
+        "tax_basis_total": 30,
+        "tax_total": 29,
+        "grand_total": 30
+      },
+      "overall_field_accuracy": 0.9867,
+      "documents_all_fields_correct": 28,
+      "xml_invariant_pass": 30,
+      "visual_invariant_pass": 29,
+      "latency_ms_visual": {
+        "median": 37.0,
+        "p95": 47.2,
+        "max": 75.0
+      },
+      "by_language": {
+        "de/en": {
+          "documents": 23,
+          "overall_field_accuracy": 0.9826
+        },
+        "fr": {
+          "documents": 7,
+          "overall_field_accuracy": 1.0
+        }
+      },
+      "known_misses": [
+        {
+          "file": "Mustangproject__MustangGnuaccountingBeispielRE-20201121_508_withBOM.pdf",
+          "field": "invoice_id",
+          "truth": "RE-20201121/508",
+          "visual": "RE-20190610/507"
+        },
+        {
+          "file": "intarsys__zugferd_2p0_EN16931_Rechnungskorrektur.pdf",
+          "field": "tax_total",
+          "truth": "-1.12",
+          "visual": "1.12"
+        }
+      ],
+      "method_note": "Label rules were written while looking at these 30 files, so this is not a held-out test. The first rule set scored 89.3% field accuracy (134/150); label gaps found in that run were fixed. Remaining misses are kept, not tuned away.",
+      "initial_rule_set": {
+        "field_matches": 134,
+        "fields": 150,
+        "field_accuracy": 0.8933
+      }
+    },
+    "xrechnung": {
+      "documents": 66,
+      "by_syntax": {
+        "UBL": 33,
+        "CII": 33
+      },
+      "invariant_checks": 198,
+      "invariant_checks_passed": 198,
+      "documents_all_invariants_ok": 66,
+      "median_ms": 0.47
+    }
+  },
+  "spendAnalytics": {
+    "module": "Spend analytics",
+    "related_project": "Supply Chain SQL Analytics",
+    "source": "https://api.ted.europa.eu/v3/notices/search",
+    "retrieved_at": "2026-12-04T09:56:02+00:00",
+    "notices": 100,
+    "total_matching": 47424,
+    "window": {
+      "from": "2026-12-01",
+      "to": "2026-12-04"
+    },
+    "valued_notices": 51,
+    "unvalued_notices": 49,
+    "total_awarded_eur": 92412559.81,
+    "median_award_eur": 315713.0,
+    "largest_award": {
+      "notice": "841705-2026",
+      "buyer": "DB Regio AG (Bukr 12)",
+      "title": "Germany – Parts of locomotives or rolling stock – Originalersatzteile_Wagenübergänge inkl. Anbauteile",
+      "eur": 25000000.0
+    },
+    "top10_award_share": 0.8383,
+    "buyers": 82,
+    "buyer_hhi": 1467.1,
+    "top_buyers": [
+      {
+        "buyer": "DB Regio AG (Bukr 12)",
+        "eur": 25000000.0,
+        "share": 0.2705,
+        "notices": 1
+      },
+      {
+        "buyer": "Hamburger Energienetze GmbH",
+        "eur": 20000000.0,
+        "share": 0.2164,
+        "notices": 1
+      },
+      {
+        "buyer": "Busservice Watzinger GmbH & Co. KG",
+        "eur": 8322000.0,
+        "share": 0.0901,
+        "notices": 1
+      },
+      {
+        "buyer": "Vestische Straßenbahnen GmbH",
+        "eur": 7664500.0,
+        "share": 0.0829,
+        "notices": 2
+      },
+      {
+        "buyer": "GfA A.d.ö.R",
+        "eur": 7600000.0,
+        "share": 0.0822,
+        "notices": 1
+      },
+      {
+        "buyer": "RhönEnergie Bus GmbH",
+        "eur": 4206000.0,
+        "share": 0.0455,
+        "notices": 2
+      },
+      {
+        "buyer": "VGF Verkehrsgesellschaft Region Fulda mbH",
+        "eur": 2850000.0,
+        "share": 0.0308,
+        "notices": 1
+      },
+      {
+        "buyer": "Landkreis Goslar",
+        "eur": 2762856.07,
+        "share": 0.0299,
+        "notices": 3
+      }
+    ],
+    "top_winners": [
+      {
+        "winner": "Hübner GmbH & Co. KG",
+        "eur": 25000000.0
+      },
+      {
+        "winner": "Daimler Buses GmbH",
+        "eur": 20192500.0
+      },
+      {
+        "winner": "GP JOULE Connect GmbH",
+        "eur": 20000000.0
+      },
+      {
+        "winner": "Cubos Service GmbH",
+        "eur": 20000000.0
+      },
+      {
+        "winner": "VESTEL Holland B.V. Germany Branch Office",
+        "eur": 20000000.0
+      },
+      {
+        "winner": "Temes Engineering GmbH",
+        "eur": 20000000.0
+      },
+      {
+        "winner": "Siemens AG",
+        "eur": 20000000.0
+      },
+      {
+        "winner": "Tritium NexGen Solutions B.V.",
+        "eur": 20000000.0
+      }
+    ],
+    "by_cpv_division": [
+      {
+        "division": "31",
+        "label": "Electrical machinery and equipment",
+        "notices": 12,
+        "valued": 5,
+        "eur": 3283127.28
+      },
+      {
+        "division": "34",
+        "label": "Transport equipment",
+        "notices": 71,
+        "valued": 33,
+        "eur": 78893576.27
+      },
+      {
+        "division": "42",
+        "label": "Industrial machinery",
+        "notices": 17,
+        "valued": 13,
+        "eur": 10235856.26
+      }
+    ]
+  }
+}
